@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:24:47.961356+00:00",
+  "generated_at": "2026-11-28T20:28:21.952695+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -26,9 +26,9 @@
         "pqc"
       ],
       "hostnames": [
-        "www.springvalley-sfusd-ca.schoolloop.com",
-        "one.one.one.one",
-        "jo-ljsd-ca.schoolloop.com"
+        "hotspot.cpqd.com.br",
+        "actualites.lcl.fr",
+        "one.one.one.one"
       ]
     },
     {
@@ -42,7 +42,8 @@
       "vulns": [],
       "tags": [],
       "hostnames": [
-        "dns9.quad9.net"
+        "dns9.quad9.net",
+        "test.readylogistics.com"
       ]
     }
   ],
