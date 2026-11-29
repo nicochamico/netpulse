@@ -1,7 +1,7 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-11-29T09:49:47.662037+00:00",
+  "last_success": "2026-11-29T18:29:42.386895+00:00",
   "items": [
     {
       "source": "The Hacker News",
@@ -41,6 +41,18 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "published": "Sun, 29 Nov 2026 10:16:42 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "published": "Sun, 29 Nov 2026 09:20:29 -0500"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "College Board confirms data breach after unauthorized password changes",
       "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "published": "Sat, 28 Nov 2026 12:45:59 -0500"
@@ -62,18 +74,6 @@
       "title": "New Boston Scientific data breach exposes personal, medical info",
       "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
       "published": "Fri, 27 Nov 2026 13:57:42 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "published": "Fri, 27 Nov 2026 12:06:13 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "published": "Fri, 27 Nov 2026 10:09:40 -0500"
     }
   ]
 }
