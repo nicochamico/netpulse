@@ -1,9 +1,25 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-11-29T01:50:58.728238+00:00",
+  "last_success": "2026-11-29T09:49:47.662037+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Professional Services",
+      "attackdate": "2026-11-28T22:42:02.457873+00:00",
+      "claim_url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=322",
+      "country": "US",
+      "data_size": null,
+      "description": "Gibson Hill, P.C. law firm (Houston, Texas) 732,795 files, 1.1 TB- File server of Gibson Hill, P.C. law firm (Houston, Texas).- 557 GB of active client files: medical records, SSN, driver licences, discovery.- 3,615 .msg emails, IT credentials, W-9, insurance, loan documents.- Client SSN scan, $500,000 settlement, Pradaxa grid.- CFA: 33% fee before suit, 40% after.    More",
+      "discovered": "2026-11-28T22:42:33.417363+00:00",
+      "domain": "",
+      "group": "rhysida",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/93f0fde3d4ed1fa05b6501f66da03b99.png",
+      "url": "https://www.ransomware.live/id/R2lic29uIEhpbGwsIFAuQy4gbGF3IGZpcm0gKEhvdXN0b24sIFRleGFzKUByaHlzaWRh",
+      "victim": "Gibson Hill, P.C. law firm (Houston, Texas)"
+    },
     {
       "activity": "Technology",
       "attackdate": "2026-11-28T16:12:09.495000+00:00",
@@ -307,22 +323,6 @@
       "screenshot": "https://images.ransomware.live/victims/dfa4ae2cbe265503a58247d0ff1e4030.png",
       "url": "https://www.ransomware.live/id/VkMgRVJQIENvbnN1bHRpbmcgUHZ0LiBMdGQuQHJoeXNpZGE=",
       "victim": "VC ERP Consulting Pvt. Ltd."
-    },
-    {
-      "activity": "Manufacturing",
-      "attackdate": "2026-11-27T08:43:12.099179+00:00",
-      "claim_url": "http://iah6477wcvisc45wl54u524fbrh4dnmtcctpg2fpe5epf3jbpkiwu4qd.onion/a/pregis/",
-      "country": "US",
-      "data_size": null,
-      "description": "[AI generated] Pregis is a United States-based company specializing in protective and flexible packaging solutions. It operates in the packaging industry, designing and manufacturing materials such as air pillows, inflatable packaging, protective mailers, foam products, and automated packaging systems. Pregis serves e-commerce, industrial, food, and retail sectors worldwide, with headquarters in Deerfield, Illinois, and manufacturing and distribution operations across North America and other regions.",
-      "discovered": "2026-11-27T08:43:28.332506+00:00",
-      "domain": "",
-      "group": "iah6477",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/ae083ea09e4345213ed460ef93221180.png",
-      "url": "https://www.ransomware.live/id/cHJlZ2lzQGlhaDY0Nzc=",
-      "victim": "pregis"
     }
   ]
 }
