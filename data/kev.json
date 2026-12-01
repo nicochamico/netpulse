@@ -1,9 +1,45 @@
 {
   "source": "CISA KEV + FIRST EPSS",
   "status": "fresh",
-  "last_success": "2026-12-01T00:59:29.852325+00:00",
-  "count": 1808,
+  "last_success": "2026-12-01T17:15:07.735194+00:00",
+  "count": 1810,
   "items": [
+    {
+      "cveID": "CVE-2026-125160",
+      "vendorProject": "TYPO3",
+      "product": "TYPO3 CMS",
+      "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
+      "dateAdded": "2026-11-30",
+      "shortDescription": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2026-12-14",
+      "knownRansomwareCampaignUse": "Unknown",
+      "forensicTriage": "No",
+      "notes": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "cwes": [
+        "CWE-209"
+      ],
+      "epss": 0.01119,
+      "epss_percentile": 0.67056
+    },
+    {
+      "cveID": "CVE-2026-61500",
+      "vendorProject": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "dateAdded": "2026-11-30",
+      "shortDescription": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2026-12-03",
+      "knownRansomwareCampaignUse": "Unknown",
+      "forensicTriage": "Yes",
+      "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://github.com/rejetto/hfs/releases/tag/v3.2.1 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "cwes": [
+        "CWE-338"
+      ],
+      "epss": 0.05981,
+      "epss_percentile": 0.9346
+    },
     {
       "cveID": "CVE-2026-120705",
       "vendorProject": "OSGeo",
@@ -21,8 +57,8 @@
         "CWE-611",
         "CWE-918"
       ],
-      "epss": null,
-      "epss_percentile": null
+      "epss": 0.2124,
+      "epss_percentile": 0.97648
     },
     {
       "cveID": "CVE-2026-129243",
@@ -39,8 +75,8 @@
       "cwes": [
         "CWE-863"
       ],
-      "epss": null,
-      "epss_percentile": null
+      "epss": 0.71195,
+      "epss_percentile": 0.99417
     },
     {
       "cveID": "CVE-2026-136716",
@@ -57,8 +93,8 @@
       "cwes": [
         "CWE-754"
       ],
-      "epss": 0.05483,
-      "epss_percentile": 0.93556
+      "epss": 0.05559,
+      "epss_percentile": 0.93024
     },
     {
       "cveID": "CVE-2026-103406",
@@ -75,8 +111,8 @@
       "cwes": [
         "CWE-78"
       ],
-      "epss": 0.01535,
-      "epss_percentile": 0.75199
+      "epss": 0.01752,
+      "epss_percentile": 0.7855
     },
     {
       "cveID": "CVE-2026-133469",
@@ -95,7 +131,7 @@
         "CWE-1287"
       ],
       "epss": 0.33324,
-      "epss_percentile": 0.9876
+      "epss_percentile": 0.98403
     },
     {
       "cveID": "CVE-2025-41450",
@@ -113,7 +149,7 @@
         "CWE-305"
       ],
       "epss": 0.05092,
-      "epss_percentile": 0.93144
+      "epss_percentile": 0.92538
     },
     {
       "cveID": "CVE-2023-25914",
@@ -131,7 +167,7 @@
         "CWE-22"
       ],
       "epss": 0.02184,
-      "epss_percentile": 0.83108
+      "epss_percentile": 0.82906
     },
     {
       "cveID": "CVE-2023-25915",
@@ -149,43 +185,7 @@
         "CWE-20"
       ],
       "epss": 0.0294,
-      "epss_percentile": 0.87882
-    },
-    {
-      "cveID": "CVE-2026-133324",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab Not Failing Securely Vulnerability",
-      "dateAdded": "2026-11-25",
-      "shortDescription": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2026-11-28",
-      "knownRansomwareCampaignUse": "Unknown",
-      "forensicTriage": "No",
-      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
-      "cwes": [
-        "CWE-636"
-      ],
-      "epss": 0.00973,
-      "epss_percentile": 0.60816
-    },
-    {
-      "cveID": "CVE-2026-133275",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "dateAdded": "2026-11-25",
-      "shortDescription": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2026-11-28",
-      "knownRansomwareCampaignUse": "Unknown",
-      "forensicTriage": "No",
-      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
-      "cwes": [
-        "CWE-434"
-      ],
-      "epss": 0.00903,
-      "epss_percentile": 0.57819
+      "epss_percentile": 0.87486
     }
   ]
 }

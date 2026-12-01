@@ -1,79 +1,79 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-01T00:59:29.852325+00:00",
+  "last_success": "2026-12-01T17:15:07.735194+00:00",
   "items": [
     {
       "source": "The Hacker News",
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "published": "Mon, 30 Nov 2026 23:23:41 +0530"
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "published": "Tue, 01 Dec 2026 22:01:45 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "published": "Mon, 30 Nov 2026 22:08:52 +0530"
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "published": "Tue, 01 Dec 2026 21:10:23 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "published": "Mon, 30 Nov 2026 21:32:56 +0530"
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "published": "Tue, 01 Dec 2026 18:06:27 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "published": "Mon, 30 Nov 2026 20:46:38 +0530"
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "published": "Tue, 01 Dec 2026 17:03:30 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "published": "Mon, 30 Nov 2026 17:53:02 +0530"
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "published": "Tue, 01 Dec 2026 15:53:27 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "published": "Mon, 30 Nov 2026 17:34:14 +0530"
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "published": "Tue, 01 Dec 2026 15:07:01 +0530"
     },
     {
       "source": "BleepingComputer",
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "published": "Mon, 30 Nov 2026 18:16:29 -0500"
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "published": "Tue, 01 Dec 2026 11:10:33 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "published": "Mon, 30 Nov 2026 16:26:26 -0500"
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "published": "Tue, 01 Dec 2026 10:01:11 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "published": "Mon, 30 Nov 2026 15:18:59 -0500"
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "published": "Tue, 01 Dec 2026 09:18:36 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "published": "Mon, 30 Nov 2026 11:20:14 -0500"
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "published": "Tue, 01 Dec 2026 08:08:08 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "published": "Mon, 30 Nov 2026 10:01:11 -0500"
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "published": "Tue, 01 Dec 2026 06:56:28 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "published": "Mon, 30 Nov 2026 08:08:08 -0500"
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "published": "Tue, 01 Dec 2026 05:47:28 -0500"
     }
   ]
 }
