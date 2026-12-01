@@ -1,79 +1,79 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-11-30T11:01:08.523111+00:00",
+  "last_success": "2026-12-01T00:59:29.852325+00:00",
   "items": [
     {
       "source": "The Hacker News",
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "published": "Mon, 30 Nov 2026 16:13:14 +0530"
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "published": "Mon, 30 Nov 2026 23:23:41 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "published": "Mon, 30 Nov 2026 14:21:11 +0530"
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "published": "Mon, 30 Nov 2026 22:08:52 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "published": "Mon, 30 Nov 2026 11:16:07 +0530"
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "published": "Mon, 30 Nov 2026 21:32:56 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "published": "Sat, 28 Nov 2026 13:38:11 +0530"
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "published": "Mon, 30 Nov 2026 20:46:38 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "published": "Fri, 27 Nov 2026 22:06:11 +0530"
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "published": "Mon, 30 Nov 2026 17:53:02 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "published": "Fri, 27 Nov 2026 17:19:34 +0530"
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "published": "Mon, 30 Nov 2026 17:34:14 +0530"
     },
     {
       "source": "BleepingComputer",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "published": "Mon, 30 Nov 2026 05:10:14 -0500"
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "published": "Mon, 30 Nov 2026 18:16:29 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "published": "Mon, 30 Nov 2026 03:53:56 -0500"
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "published": "Mon, 30 Nov 2026 16:26:26 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "published": "Sun, 29 Nov 2026 10:16:42 -0500"
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "published": "Mon, 30 Nov 2026 15:18:59 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "published": "Sun, 29 Nov 2026 09:20:29 -0500"
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "published": "Mon, 30 Nov 2026 11:20:14 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "published": "Sat, 28 Nov 2026 12:45:59 -0500"
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "published": "Mon, 30 Nov 2026 10:01:11 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "published": "Sat, 28 Nov 2026 10:32:49 -0500"
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "published": "Mon, 30 Nov 2026 08:08:08 -0500"
     }
   ]
 }
