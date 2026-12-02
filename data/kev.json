@@ -1,7 +1,7 @@
 {
   "source": "CISA KEV + FIRST EPSS",
   "status": "fresh",
-  "last_success": "2026-12-01T17:15:07.735194+00:00",
+  "last_success": "2026-12-02T14:53:02.810937+00:00",
   "count": 1810,
   "items": [
     {
@@ -19,8 +19,8 @@
       "cwes": [
         "CWE-209"
       ],
-      "epss": 0.01119,
-      "epss_percentile": 0.67056
+      "epss": 0.00857,
+      "epss_percentile": 0.59551
     },
     {
       "cveID": "CVE-2026-61500",
@@ -37,8 +37,8 @@
       "cwes": [
         "CWE-338"
       ],
-      "epss": 0.05981,
-      "epss_percentile": 0.9346
+      "epss": 0.06452,
+      "epss_percentile": 0.93883
     },
     {
       "cveID": "CVE-2026-120705",
@@ -57,8 +57,8 @@
         "CWE-611",
         "CWE-918"
       ],
-      "epss": 0.2124,
-      "epss_percentile": 0.97648
+      "epss": 0.22743,
+      "epss_percentile": 0.97777
     },
     {
       "cveID": "CVE-2026-129243",
@@ -94,7 +94,7 @@
         "CWE-754"
       ],
       "epss": 0.05559,
-      "epss_percentile": 0.93024
+      "epss_percentile": 0.93036
     },
     {
       "cveID": "CVE-2026-103406",
@@ -111,8 +111,8 @@
       "cwes": [
         "CWE-78"
       ],
-      "epss": 0.01752,
-      "epss_percentile": 0.7855
+      "epss": 0.01822,
+      "epss_percentile": 0.79426
     },
     {
       "cveID": "CVE-2026-133469",
@@ -131,7 +131,7 @@
         "CWE-1287"
       ],
       "epss": 0.33324,
-      "epss_percentile": 0.98403
+      "epss_percentile": 0.98405
     },
     {
       "cveID": "CVE-2025-41450",
@@ -149,7 +149,7 @@
         "CWE-305"
       ],
       "epss": 0.05092,
-      "epss_percentile": 0.92538
+      "epss_percentile": 0.92551
     },
     {
       "cveID": "CVE-2023-25914",
@@ -167,7 +167,7 @@
         "CWE-22"
       ],
       "epss": 0.02184,
-      "epss_percentile": 0.82906
+      "epss_percentile": 0.82928
     },
     {
       "cveID": "CVE-2023-25915",
@@ -185,7 +185,7 @@
         "CWE-20"
       ],
       "epss": 0.0294,
-      "epss_percentile": 0.87486
+      "epss_percentile": 0.87504
     }
   ]
 }
