@@ -1,7 +1,7 @@
 {
   "source": "CISA KEV + FIRST EPSS",
   "status": "fresh",
-  "last_success": "2026-12-02T14:53:02.810937+00:00",
+  "last_success": "2026-12-03T17:00:15.960830+00:00",
   "count": 1810,
   "items": [
     {
@@ -20,7 +20,7 @@
         "CWE-209"
       ],
       "epss": 0.00857,
-      "epss_percentile": 0.59551
+      "epss_percentile": 0.59651
     },
     {
       "cveID": "CVE-2026-61500",
@@ -37,8 +37,8 @@
       "cwes": [
         "CWE-338"
       ],
-      "epss": 0.06452,
-      "epss_percentile": 0.93883
+      "epss": 0.5532,
+      "epss_percentile": 0.9905
     },
     {
       "cveID": "CVE-2026-120705",
@@ -58,7 +58,7 @@
         "CWE-918"
       ],
       "epss": 0.22743,
-      "epss_percentile": 0.97777
+      "epss_percentile": 0.97783
     },
     {
       "cveID": "CVE-2026-129243",
@@ -76,7 +76,7 @@
         "CWE-863"
       ],
       "epss": 0.71195,
-      "epss_percentile": 0.99417
+      "epss_percentile": 0.99419
     },
     {
       "cveID": "CVE-2026-136716",
@@ -94,7 +94,7 @@
         "CWE-754"
       ],
       "epss": 0.05559,
-      "epss_percentile": 0.93036
+      "epss_percentile": 0.93058
     },
     {
       "cveID": "CVE-2026-103406",
@@ -112,7 +112,7 @@
         "CWE-78"
       ],
       "epss": 0.01822,
-      "epss_percentile": 0.79426
+      "epss_percentile": 0.79487
     },
     {
       "cveID": "CVE-2026-133469",
@@ -131,7 +131,7 @@
         "CWE-1287"
       ],
       "epss": 0.33324,
-      "epss_percentile": 0.98405
+      "epss_percentile": 0.98409
     },
     {
       "cveID": "CVE-2025-41450",
@@ -149,7 +149,7 @@
         "CWE-305"
       ],
       "epss": 0.05092,
-      "epss_percentile": 0.92551
+      "epss_percentile": 0.92574
     },
     {
       "cveID": "CVE-2023-25914",
@@ -167,7 +167,7 @@
         "CWE-22"
       ],
       "epss": 0.02184,
-      "epss_percentile": 0.82928
+      "epss_percentile": 0.82979
     },
     {
       "cveID": "CVE-2023-25915",
@@ -185,7 +185,7 @@
         "CWE-20"
       ],
       "epss": 0.0294,
-      "epss_percentile": 0.87504
+      "epss_percentile": 0.87543
     }
   ]
 }

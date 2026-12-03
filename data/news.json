@@ -1,79 +1,79 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-02T14:53:02.810937+00:00",
+  "last_success": "2026-12-03T17:00:15.960830+00:00",
   "items": [
     {
       "source": "The Hacker News",
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "published": "Wed, 02 Dec 2026 19:00:23 +0530"
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "published": "Thu, 03 Dec 2026 19:43:09 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "published": "Wed, 02 Dec 2026 17:00:00 +0530"
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "published": "Thu, 03 Dec 2026 18:04:55 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "published": "Wed, 02 Dec 2026 14:56:17 +0530"
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "published": "Thu, 03 Dec 2026 17:33:32 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "published": "Wed, 02 Dec 2026 11:52:12 +0530"
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "published": "Thu, 03 Dec 2026 15:03:45 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "published": "Tue, 01 Dec 2026 22:20:26 +0530"
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "published": "Thu, 03 Dec 2026 14:26:46 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "published": "Tue, 01 Dec 2026 22:01:45 +0530"
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "published": "Thu, 03 Dec 2026 12:33:36 +0530"
     },
     {
       "source": "BleepingComputer",
-      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-      "published": "Wed, 02 Dec 2026 08:05:42 -0500"
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "published": "Thu, 03 Dec 2026 10:01:11 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "HPE warns of hardcoded credentials in Networking COP platform",
-      "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-      "published": "Wed, 02 Dec 2026 06:31:04 -0500"
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "published": "Thu, 03 Dec 2026 09:14:17 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "FBI warns of scammers impersonating European venture capitalists",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-      "published": "Wed, 02 Dec 2026 05:16:28 -0500"
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "published": "Thu, 03 Dec 2026 08:30:00 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Google upgrades Android security and scam protection features",
-      "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-      "published": "Wed, 02 Dec 2026 03:54:02 -0500"
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "published": "Thu, 03 Dec 2026 06:33:14 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "published": "Tue, 01 Dec 2026 16:59:05 -0500"
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "published": "Thu, 03 Dec 2026 05:20:08 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "published": "Tue, 01 Dec 2026 15:35:25 -0500"
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "published": "Thu, 03 Dec 2026 04:08:34 -0500"
     }
   ]
 }
