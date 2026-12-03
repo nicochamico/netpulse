@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:31:26.320544+00:00",
+  "generated_at": "2026-12-03T10:41:13.049008+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -26,9 +26,10 @@
         "pqc"
       ],
       "hostnames": [
-        "jcb-brazil-wlc.jcb.com",
-        "securelogin.disney.com",
-        "one.one.one.one"
+        "portal-wls.bancoripley.cl",
+        "one.one.one.one",
+        "bancoripley.cl",
+        "wifipw.smit.ee"
       ]
     },
     {
@@ -42,8 +43,8 @@
       "vulns": [],
       "tags": [],
       "hostnames": [
-        "dns9.quad9.net",
-        "test.readylogistics.com"
+        "test.itris.ch",
+        "dns9.quad9.net"
       ]
     }
   ],
