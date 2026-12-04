@@ -1,8 +1,38 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-04T09:27:35.929466+00:00",
+  "last_success": "2026-12-04T18:41:48.422543+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "published": "Fri, 04 Dec 2026 21:46:11 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "published": "Fri, 04 Dec 2026 17:32:04 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "published": "Fri, 04 Dec 2026 17:06:14 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "published": "Fri, 04 Dec 2026 16:31:47 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "published": "Fri, 04 Dec 2026 15:26:39 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
@@ -10,70 +40,40 @@
       "published": "Fri, 04 Dec 2026 12:56:58 +0530"
     },
     {
-      "source": "The Hacker News",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "published": "Fri, 04 Dec 2026 12:38:57 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "published": "Fri, 04 Dec 2026 09:49:14 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "published": "Thu, 03 Dec 2026 23:53:43 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "published": "Thu, 03 Dec 2026 23:15:35 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "published": "Thu, 03 Dec 2026 23:13:10 +0530"
+      "source": "BleepingComputer",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "published": "Fri, 04 Dec 2026 13:09:49 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Woolworths discloses data breach affecting 14 million Australians",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "published": "Fri, 04 Dec 2026 03:38:40 -0500"
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "published": "Fri, 04 Dec 2026 10:00:10 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "published": "Fri, 04 Dec 2026 02:37:14 -0500"
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "published": "Fri, 04 Dec 2026 09:15:23 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "published": "Thu, 03 Dec 2026 20:08:48 -0500"
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "published": "Fri, 04 Dec 2026 08:05:24 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "published": "Thu, 03 Dec 2026 17:14:03 -0500"
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "published": "Fri, 04 Dec 2026 05:50:25 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "published": "Thu, 03 Dec 2026 16:39:06 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "published": "Thu, 03 Dec 2026 16:04:26 -0500"
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "published": "Fri, 04 Dec 2026 04:44:22 -0500"
     }
   ]
 }
