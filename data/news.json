@@ -1,8 +1,20 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-05T01:31:16.979356+00:00",
+  "last_success": "2026-12-05T10:10:00.947142+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "published": "Sat, 05 Dec 2026 11:25:22 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "published": "Sat, 05 Dec 2026 11:21:09 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -26,18 +38,6 @@
       "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
       "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
       "published": "Fri, 04 Dec 2026 16:31:47 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "published": "Fri, 04 Dec 2026 15:26:39 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "published": "Fri, 04 Dec 2026 12:56:58 +0530"
     },
     {
       "source": "BleepingComputer",
