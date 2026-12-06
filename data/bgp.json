@@ -1,30 +1,11 @@
 {
-  "generated_at": "2026-12-06T02:48:37.614101+00:00",
+  "generated_at": "2026-12-06T11:28:45.468366+00:00",
   "source": "RIPEstat (looking-glass, rpki-validation, bgp-updates, as-overview)",
   "watchlist_size": 2,
-  "anomalies": 1,
+  "anomalies": 0,
   "churn_events": 0,
-  "signal": 35,
+  "signal": 0,
   "events": [
-    {
-      "event": "WITHDRAWN",
-      "prefix": "8.8.8.0/24",
-      "origin_asn": 15169,
-      "origins_seen": [],
-      "name": "Google DNS",
-      "holder": "AS15169",
-      "status": "WITHDRAWN",
-      "rpki": "n/a",
-      "updates_24h": {
-        "announcements": 78,
-        "withdrawals": 4
-      },
-      "updates_per_peer": 0,
-      "peers_visible": 0,
-      "is_security_anomaly": true,
-      "severity": 20,
-      "ts": "2026-12-06T02:48:27.428300+00:00"
-    },
     {
       "event": "OK",
       "prefix": "1.1.1.0/24",
@@ -37,14 +18,35 @@
       "status": "OK",
       "rpki": "valid",
       "updates_24h": {
-        "announcements": 87,
+        "announcements": 61,
         "withdrawals": 1
       },
-      "updates_per_peer": 0.24,
+      "updates_per_peer": 0.17,
       "peers_visible": 365,
       "is_security_anomaly": false,
       "severity": 0,
-      "ts": "2026-12-06T02:48:37.614037+00:00"
+      "ts": "2026-12-06T11:28:45.468294+00:00"
+    },
+    {
+      "event": "OK",
+      "prefix": "8.8.8.0/24",
+      "origin_asn": 15169,
+      "origins_seen": [
+        15169
+      ],
+      "name": "Google DNS",
+      "holder": "GOOGLE - Google LLC",
+      "status": "OK",
+      "rpki": "valid",
+      "updates_24h": {
+        "announcements": 68,
+        "withdrawals": 2
+      },
+      "updates_per_peer": 0.19,
+      "peers_visible": 366,
+      "is_security_anomaly": false,
+      "severity": 0,
+      "ts": "2026-12-06T11:28:40.813342+00:00"
     }
   ]
 }
