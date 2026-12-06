@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:44:45.179697+00:00",
+  "generated_at": "2026-12-06T02:48:37.953005+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -12,6 +12,7 @@
         80,
         443,
         2082,
+        2083,
         2086,
         2087,
         2095,
@@ -25,10 +26,9 @@
         "pqc"
       ],
       "hostnames": [
-        "one.one.one.one",
-        "prueba.alimerka.es",
-        "alimerka.es",
-        "cert-test.sean.oit.duke.edu"
+        "ns1.winawer.com",
+        "schs.schoolloop.com",
+        "one.one.one.one"
       ]
     },
     {
