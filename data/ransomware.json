@@ -1,9 +1,41 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-06T01:27:48.759258+00:00",
+  "last_success": "2026-12-06T09:52:09.935792+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Healthcare",
+      "attackdate": "2026-12-06T04:30:45.483643+00:00",
+      "claim_url": "http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/pending.html#Mount%20Sinai%20Health%20System",
+      "country": "US",
+      "data_size": null,
+      "description": "Status: Pending | Leak date: 2026-12-08 13:00 UTC\nMount Sinai Health System is a US academic medical system in New York (mountsinai.org, $12.8B+ revenue)\nWe hold ≈2,400,000 research and survey records across 141 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpjmzoroeha6j3h4jn6c67ssmwvqnl2lroubfad.onion/8AqrTfB4q5SSaSkm/Mount_Sinai_Samples.7z\nPublication deadline:\n2026-12-08 13:00 UTC\n·\nTime remaining: 2d 09h 11m 20s.",
+      "discovered": "2026-12-06T04:30:59.747528+00:00",
+      "domain": "mountsinai.org",
+      "group": "Redwire",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/3a2768bbfda752e54441b5f596497b4b.png",
+      "url": "https://www.ransomware.live/id/TW91bnQgU2luYWkgSGVhbHRoIFN5c3RlbUBSZWR3aXJl",
+      "victim": "Mount Sinai Health System"
+    },
+    {
+      "activity": "Transportation",
+      "attackdate": "2026-12-06T00:47:00+00:00",
+      "claim_url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/estes-express-lines/",
+      "country": "US",
+      "data_size": null,
+      "description": "The dataset contains a substantial amount of personal and operational information related to drivers, terminals, and shipping operations.\n\nThe records contain 50,000 entries of sensitive personal, contact, and operational information relating to drivers, customers, and shipping facilities.\n\nThe personal information includes driver names, personal email addresses, phone numbers, associated with drivers, terminals, shippers, and consignees.\n\nThe operational data includes terminal information, facility addresses, gate access details, door codes, padlock codes, and rail yard access information.\n\nWe also have a large archive of dispatch messages covering multiple years, providing additional insight into shipping and dispatch operations. An account mapping file is also included, identifying confirmed existing accounts.\n\nWhat we want: $100,000 in bitcoin or monero.\n\nThe moment that timer hits zero the whole file goes public for free. [Sector: Transportation]",
+      "discovered": "2026-12-06T01:51:22.013132+00:00",
+      "domain": "",
+      "group": "emperador",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/00d37964ed23f65355e6ecb23d8733c2.png",
+      "url": "https://www.ransomware.live/id/RXN0ZXMgRXhwcmVzcyBMaW5lc0BlbXBlcmFkb3I=",
+      "victim": "Estes Express Lines"
+    },
     {
       "activity": "Manufacturing",
       "attackdate": "2026-12-05T19:40:12.047829+00:00",
@@ -291,38 +323,6 @@
       "screenshot": "https://images.ransomware.live/victims/1676bf3b70e82cbf8f582dc290ee39c8.png",
       "url": "https://www.ransomware.live/id/SmFzcGVyIENvdW50eSBSZW1jQHBsYXk=",
       "victim": "Jasper County Remc"
-    },
-    {
-      "activity": "Manufacturing",
-      "attackdate": "2026-12-04T19:22:03.409391+00:00",
-      "claim_url": "http://ee2iit5piqlarwz3kxm6ctkpbpt2olsxadq7lclqwnhlzaafamfbpiid.onion/project/U7M4grTdQpUDrKgB/",
-      "country": "IN",
-      "data_size": null,
-      "description": "Country: Millenium Plaza Tower B 403,404 Gurgaon, India |\nWebsite: www.bauer-india.com |\nRevenue: $17.9 Million |\nIndustry: Civil Engineering Construction |\nEmployees: 201-500 | \nProperties: 704 GB (743,349 Files, 174,786 Folders)",
-      "discovered": "2026-12-04T19:22:47.194544+00:00",
-      "domain": "www.bauer-india.com",
-      "group": "Global Secret Group",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/397760064d1ae9c0535ecf8394804e80.png",
-      "url": "https://www.ransomware.live/id/QmF1ZXIgRW5naW5lZXJpbmcgSW5kaWEgUHJpdmF0ZUBHbG9iYWwgU2VjcmV0IEdyb3Vw",
-      "victim": "Bauer Engineering India Private"
-    },
-    {
-      "activity": "Not Found",
-      "attackdate": "2026-12-04T19:09:02.849138+00:00",
-      "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-      "country": "",
-      "data_size": null,
-      "description": "consumer goods (household and personal care brands) · London, United Kingdom | [PENDING EXPOSURE]",
-      "discovered": "2026-12-04T19:09:21.612448+00:00",
-      "domain": "",
-      "group": "N0n",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
-      "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU2QE4wbg==",
-      "victim": "Company #356"
     }
   ]
 }
