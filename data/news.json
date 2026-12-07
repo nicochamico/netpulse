@@ -1,7 +1,7 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-06T18:30:29.873998+00:00",
+  "last_success": "2026-12-07T00:56:15.672995+00:00",
   "items": [
     {
       "source": "The Hacker News",
@@ -41,6 +41,24 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "published": "Sun, 06 Dec 2026 16:27:55 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "published": "Sun, 06 Dec 2026 16:01:30 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "published": "Sun, 06 Dec 2026 13:36:49 -0500"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
       "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
       "published": "Sun, 06 Dec 2026 12:23:14 -0500"
@@ -56,24 +74,6 @@
       "title": "Mixpanel discloses new security breach impacting customers",
       "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
       "published": "Sat, 05 Dec 2026 15:33:30 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "published": "Sat, 05 Dec 2026 14:29:11 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "published": "Sat, 05 Dec 2026 10:05:15 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "published": "Sat, 05 Dec 2026 09:10:19 -0500"
     }
   ]
 }
