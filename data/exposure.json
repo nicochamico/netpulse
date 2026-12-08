@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:57:49.775470+00:00",
+  "generated_at": "2026-12-08T10:44:13.701910+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -25,9 +25,9 @@
         "pqc"
       ],
       "hostnames": [
-        "les-ausd-ca.schoolloop.com",
-        "one.one.one.one",
-        "pomeroy.new.schoolloop.com"
+        "admin.ugrocapital.com",
+        "guest-login.health.unm.edu",
+        "one.one.one.one"
       ]
     },
     {
