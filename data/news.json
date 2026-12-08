@@ -1,8 +1,26 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-07T23:34:01.528506+00:00",
+  "last_success": "2026-12-08T09:46:57.217293+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "published": "Tue, 08 Dec 2026 14:18:17 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "published": "Tue, 08 Dec 2026 13:14:42 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "published": "Tue, 08 Dec 2026 11:40:57 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
@@ -22,22 +40,22 @@
       "published": "Mon, 07 Dec 2026 19:14:30 +0530"
     },
     {
-      "source": "The Hacker News",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "published": "Mon, 07 Dec 2026 18:26:26 +0530"
+      "source": "BleepingComputer",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "published": "Tue, 08 Dec 2026 03:38:40 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "published": "Mon, 07 Dec 2026 17:09:40 +0530"
+      "source": "BleepingComputer",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "published": "Tue, 08 Dec 2026 02:36:09 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "published": "Mon, 07 Dec 2026 13:58:10 +0530"
+      "source": "BleepingComputer",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "published": "Mon, 07 Dec 2026 20:25:53 -0500"
     },
     {
       "source": "BleepingComputer",
@@ -56,24 +74,6 @@
       "title": "LG Energy Solution cyberattack disrupts global production",
       "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
       "published": "Mon, 07 Dec 2026 15:30:40 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "published": "Mon, 07 Dec 2026 13:25:28 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "published": "Mon, 07 Dec 2026 10:00:10 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "published": "Mon, 07 Dec 2026 09:51:42 -0500"
     }
   ]
 }
