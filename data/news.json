@@ -1,8 +1,14 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-08T21:43:36.989872+00:00",
+  "last_success": "2026-12-09T06:24:42.704857+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "published": "Wed, 09 Dec 2026 10:22:38 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
@@ -34,10 +40,22 @@
       "published": "Tue, 08 Dec 2026 16:50:18 +0530"
     },
     {
-      "source": "The Hacker News",
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "published": "Tue, 08 Dec 2026 16:19:13 +0530"
+      "source": "BleepingComputer",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "published": "Tue, 08 Dec 2026 17:56:57 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "published": "Tue, 08 Dec 2026 17:26:09 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "published": "Tue, 08 Dec 2026 16:55:55 -0500"
     },
     {
       "source": "BleepingComputer",
@@ -56,24 +74,6 @@
       "title": "Texas Workforce Commission down for days amid account hijack reports",
       "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
       "published": "Tue, 08 Dec 2026 14:34:56 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "published": "Tue, 08 Dec 2026 14:03:53 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "New macOS malware hides remote access behind virtual display",
-      "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "published": "Tue, 08 Dec 2026 13:55:03 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-      "published": "Tue, 08 Dec 2026 13:41:02 -0500"
     }
   ]
 }
