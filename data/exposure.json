@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:45:51.180598+00:00",
+  "generated_at": "2026-12-09T22:08:13.641632+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -39,9 +39,12 @@
       ],
       "risky_ports": [],
       "vulns": [],
-      "tags": [],
+      "tags": [
+        "pqc"
+      ],
       "hostnames": [
-        "dns9.quad9.net"
+        "dns9.quad9.net",
+        "test.itris.ch"
       ]
     }
   ],
