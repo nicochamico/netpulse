@@ -1,7 +1,7 @@
 {
   "source": "CISA KEV + FIRST EPSS",
   "status": "fresh",
-  "last_success": "2026-12-09T06:24:42.704857+00:00",
+  "last_success": "2026-12-09T22:01:12.764260+00:00",
   "count": 1815,
   "items": [
     {
@@ -20,7 +20,7 @@
         "CWE-79"
       ],
       "epss": 0.03058,
-      "epss_percentile": 0.88066
+      "epss_percentile": 0.88142
     },
     {
       "cveID": "CVE-2026-139934",
@@ -37,8 +37,8 @@
       "cwes": [
         "CWE-863"
       ],
-      "epss": 0.04036,
-      "epss_percentile": 0.90948
+      "epss": 0.09728,
+      "epss_percentile": 0.95693
     },
     {
       "cveID": "CVE-2026-80325",
@@ -56,7 +56,7 @@
         "CWE-732"
       ],
       "epss": 0.32436,
-      "epss_percentile": 0.9838
+      "epss_percentile": 0.98391
     },
     {
       "cveID": "CVE-2026-80326",
@@ -74,7 +74,7 @@
         "CWE-281"
       ],
       "epss": 0.02527,
-      "epss_percentile": 0.85474
+      "epss_percentile": 0.85565
     },
     {
       "cveID": "CVE-2026-87887",
@@ -91,8 +91,8 @@
       "cwes": [
         "CWE-863"
       ],
-      "epss": 0.01841,
-      "epss_percentile": 0.79811
+      "epss": 0.04833,
+      "epss_percentile": 0.92317
     },
     {
       "cveID": "CVE-2026-125160",
@@ -110,7 +110,7 @@
         "CWE-209"
       ],
       "epss": 0.0092,
-      "epss_percentile": 0.61618
+      "epss_percentile": 0.61787
     },
     {
       "cveID": "CVE-2026-61500",
@@ -128,7 +128,7 @@
         "CWE-338"
       ],
       "epss": 0.5532,
-      "epss_percentile": 0.99056
+      "epss_percentile": 0.99062
     },
     {
       "cveID": "CVE-2026-120705",
@@ -148,7 +148,7 @@
         "CWE-918"
       ],
       "epss": 0.40193,
-      "epss_percentile": 0.98678
+      "epss_percentile": 0.98687
     },
     {
       "cveID": "CVE-2026-129243",
@@ -166,7 +166,7 @@
         "CWE-863"
       ],
       "epss": 0.38507,
-      "epss_percentile": 0.98618
+      "epss_percentile": 0.98627
     },
     {
       "cveID": "CVE-2026-136716",
@@ -183,8 +183,8 @@
       "cwes": [
         "CWE-754"
       ],
-      "epss": 0.54725,
-      "epss_percentile": 0.99045
+      "epss": 0.55343,
+      "epss_percentile": 0.99063
     }
   ]
 }
