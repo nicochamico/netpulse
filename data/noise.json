@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:08:13.370914+00:00",
+  "generated_at": "2026-12-10T10:24:22.886776+00:00",
   "sources": [
     "abuse.ch Feodo Tracker",
     "GreyNoise Community (optional)"
@@ -23,7 +23,7 @@
       "riot": false,
       "classification": "malicious",
       "name": "unknown",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     }
   ],
   "signal": 5
