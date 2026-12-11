@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:24:23.215625+00:00",
+  "generated_at": "2026-12-11T03:43:26.489508+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -16,6 +16,7 @@
         2087,
         2095,
         2096,
+        8443,
         8880
       ],
       "risky_ports": [],
@@ -24,9 +25,9 @@
         "pqc"
       ],
       "hostnames": [
-        "one.one.one.one",
-        "infra.theiconic.com.au",
-        "static.yy.com"
+        "admin.ugrocapital.com",
+        "guest-login.health.unm.edu",
+        "one.one.one.one"
       ]
     },
     {
@@ -42,8 +43,8 @@
         "pqc"
       ],
       "hostnames": [
-        "test.sewan.es",
-        "dns9.quad9.net"
+        "dns9.quad9.net",
+        "test.itris.ch"
       ]
     }
   ],
