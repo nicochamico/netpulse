@@ -1,8 +1,26 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-11T22:50:52.160081+00:00",
+  "last_success": "2026-12-12T12:06:35.114242+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "published": "Sat, 12 Dec 2026 16:23:27 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published": "Sat, 12 Dec 2026 15:40:06 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "published": "Sat, 12 Dec 2026 15:14:28 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
@@ -20,24 +38,6 @@
       "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
       "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
       "published": "Fri, 11 Dec 2026 18:10:00 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "published": "Fri, 11 Dec 2026 17:30:03 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "published": "Fri, 11 Dec 2026 14:49:37 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "published": "Fri, 11 Dec 2026 13:43:21 +0530"
     },
     {
       "source": "BleepingComputer",
