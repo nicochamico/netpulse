@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:10:03.663644+00:00",
+  "generated_at": "2026-12-12T10:31:50.275746+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -12,7 +12,6 @@
         80,
         443,
         2082,
-        2086,
         2087,
         2095,
         2096,
@@ -24,9 +23,10 @@
         "pqc"
       ],
       "hostnames": [
+        "chelwood-aps-nm.schoolloop.com",
+        "nology.co.za",
         "one.one.one.one",
-        "infra.theiconic.com.au",
-        "static.yy.com"
+        "webmail.nology.co.za"
       ]
     },
     {
@@ -40,7 +40,8 @@
       "vulns": [],
       "tags": [],
       "hostnames": [
-        "dns9.quad9.net"
+        "dns9.quad9.net",
+        "test.readylogistics.com"
       ]
     }
   ],
