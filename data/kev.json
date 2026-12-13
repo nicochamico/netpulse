@@ -1,7 +1,7 @@
 {
   "source": "CISA KEV + FIRST EPSS",
   "status": "fresh",
-  "last_success": "2026-12-12T12:06:35.114242+00:00",
+  "last_success": "2026-12-13T05:01:03.141354+00:00",
   "count": 1826,
   "items": [
     {
@@ -19,8 +19,8 @@
       "cwes": [
         "CWE-116"
       ],
-      "epss": 0.0233,
-      "epss_percentile": 0.84358
+      "epss": 0.04621,
+      "epss_percentile": 0.92145
     },
     {
       "cveID": "CVE-2026-136858",
@@ -38,7 +38,7 @@
         "CWE-639"
       ],
       "epss": 0.10789,
-      "epss_percentile": 0.96078
+      "epss_percentile": 0.96083
     },
     {
       "cveID": "CVE-2026-147577",
@@ -56,7 +56,7 @@
         "CWE-287"
       ],
       "epss": 0.04002,
-      "epss_percentile": 0.91046
+      "epss_percentile": 0.91062
     },
     {
       "cveID": "CVE-2026-0342",
@@ -74,7 +74,7 @@
         "CWE-347"
       ],
       "epss": 0.01611,
-      "epss_percentile": 0.77164
+      "epss_percentile": 0.77186
     },
     {
       "cveID": "CVE-2026-105519",
@@ -91,8 +91,8 @@
       "cwes": [
         "CWE-41"
       ],
-      "epss": 0.09476,
-      "epss_percentile": 0.95683
+      "epss": 0.55467,
+      "epss_percentile": 0.99101
     },
     {
       "cveID": "CVE-2026-23871",
@@ -110,7 +110,7 @@
         "CWE-20"
       ],
       "epss": 0.01586,
-      "epss_percentile": 0.76825
+      "epss_percentile": 0.76846
     },
     {
       "cveID": "CVE-2026-52910",
@@ -127,8 +127,8 @@
       "cwes": [
         "CWE-362"
       ],
-      "epss": 0.0036,
-      "epss_percentile": 0.31764
+      "epss": 0.00665,
+      "epss_percentile": 0.53499
     },
     {
       "cveID": "CVE-2026-142748",
@@ -164,7 +164,7 @@
         "CWE-95"
       ],
       "epss": 0.1246,
-      "epss_percentile": 0.96446
+      "epss_percentile": 0.9645
     },
     {
       "cveID": "CVE-2026-144435",
@@ -182,7 +182,7 @@
         "CWE-918"
       ],
       "epss": 0.0249,
-      "epss_percentile": 0.85427
+      "epss_percentile": 0.85449
     }
   ]
 }
