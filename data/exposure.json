@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:27:52.680064+00:00",
+  "generated_at": "2026-12-14T06:40:20.675775+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -23,10 +23,9 @@
         "pqc"
       ],
       "hostnames": [
-        "chelwood-aps-nm.schoolloop.com",
-        "nology.co.za",
+        "visitors.pauliggroup.com",
         "one.one.one.one",
-        "webmail.nology.co.za"
+        "vasaguest.vasakronan.se"
       ]
     },
     {
