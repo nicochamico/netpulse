@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:40:20.675775+00:00",
+  "generated_at": "2026-12-15T02:47:21.205453+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -13,9 +13,7 @@
         443,
         2082,
         2087,
-        2095,
-        2096,
-        8880
+        2095
       ],
       "risky_ports": [],
       "vulns": [],
@@ -23,9 +21,9 @@
         "pqc"
       ],
       "hostnames": [
-        "visitors.pauliggroup.com",
-        "one.one.one.one",
-        "vasaguest.vasakronan.se"
+        "bld09.conrep.com",
+        "qa-aegonlife.com",
+        "one.one.one.one"
       ]
     },
     {
