@@ -1,79 +1,79 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-15T07:18:03.250399+00:00",
+  "last_success": "2026-12-16T03:27:05.951723+00:00",
   "items": [
     {
       "source": "The Hacker News",
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "published": "Mon, 14 Dec 2026 22:31:55 +0530"
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "published": "Tue, 15 Dec 2026 21:52:43 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "published": "Mon, 14 Dec 2026 22:22:05 +0530"
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "published": "Tue, 15 Dec 2026 21:40:25 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "published": "Mon, 14 Dec 2026 21:07:39 +0530"
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "published": "Tue, 15 Dec 2026 19:57:17 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "published": "Mon, 14 Dec 2026 18:46:33 +0530"
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "published": "Tue, 15 Dec 2026 18:10:00 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "published": "Mon, 14 Dec 2026 18:46:08 +0530"
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "published": "Tue, 15 Dec 2026 18:05:00 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-      "published": "Mon, 14 Dec 2026 17:10:03 +0530"
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "published": "Tue, 15 Dec 2026 16:30:00 +0530"
     },
     {
       "source": "BleepingComputer",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "published": "Mon, 14 Dec 2026 16:56:54 -0500"
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "published": "Tue, 15 Dec 2026 15:53:52 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "published": "Mon, 14 Dec 2026 15:59:49 -0500"
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "published": "Tue, 15 Dec 2026 15:00:03 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "published": "Mon, 14 Dec 2026 14:32:22 -0500"
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "published": "Tue, 15 Dec 2026 11:18:25 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "published": "Mon, 14 Dec 2026 11:36:17 -0500"
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "published": "Tue, 15 Dec 2026 11:00:30 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "published": "Mon, 14 Dec 2026 10:01:11 -0500"
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "published": "Tue, 15 Dec 2026 10:01:11 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "published": "Mon, 14 Dec 2026 09:04:56 -0500"
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "published": "Tue, 15 Dec 2026 06:14:19 -0500"
     }
   ]
 }
