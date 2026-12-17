@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:52:11.412719+00:00",
+  "generated_at": "2026-12-17T01:18:54.106890+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -13,17 +13,18 @@
         443,
         2082,
         2087,
-        2095
+        2095,
+        8080
       ],
       "risky_ports": [],
       "vulns": [],
       "tags": [
+        "http3",
         "pqc"
       ],
       "hostnames": [
-        "www.granadahs.schoolloop.com",
-        "one.one.one.one",
-        "ravenswood.ptly.com"
+        "wireless-webauth.nexworks.com",
+        "one.one.one.one"
       ]
     },
     {
@@ -35,10 +36,12 @@
       ],
       "risky_ports": [],
       "vulns": [],
-      "tags": [],
+      "tags": [
+        "pqc"
+      ],
       "hostnames": [
-        "test.sewan.es",
-        "dns9.quad9.net"
+        "dns9.quad9.net",
+        "tr.covra.nl"
       ]
     }
   ],
