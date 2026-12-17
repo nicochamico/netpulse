@@ -1,79 +1,79 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-17T09:35:05.689378+00:00",
+  "last_success": "2026-12-17T16:15:50.812943+00:00",
   "items": [
     {
       "source": "The Hacker News",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "published": "Thu, 17 Dec 2026 14:17:35 +0530"
+      "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "published": "Thu, 17 Dec 2026 20:25:00 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "published": "Thu, 17 Dec 2026 14:06:28 +0530"
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "published": "Thu, 17 Dec 2026 20:19:19 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "published": "Thu, 17 Dec 2026 14:00:11 +0530"
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "published": "Thu, 17 Dec 2026 19:54:20 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "published": "Thu, 17 Dec 2026 13:31:26 +0530"
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "published": "Thu, 17 Dec 2026 19:21:19 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "published": "Thu, 17 Dec 2026 12:44:15 +0530"
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "published": "Thu, 17 Dec 2026 18:27:41 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "published": "Thu, 17 Dec 2026 10:46:22 +0530"
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "published": "Thu, 17 Dec 2026 18:10:00 +0530"
     },
     {
       "source": "BleepingComputer",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "published": "Wed, 16 Dec 2026 20:34:34 -0500"
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "published": "Thu, 17 Dec 2026 10:29:51 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "published": "Wed, 16 Dec 2026 17:32:21 -0500"
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "published": "Thu, 17 Dec 2026 10:01:11 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "published": "Wed, 16 Dec 2026 16:37:40 -0500"
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "published": "Thu, 17 Dec 2026 09:27:54 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "published": "Wed, 16 Dec 2026 15:46:03 -0500"
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "published": "Thu, 17 Dec 2026 08:24:48 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "published": "Wed, 16 Dec 2026 15:42:34 -0500"
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "published": "Thu, 17 Dec 2026 07:21:42 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "published": "Wed, 16 Dec 2026 14:04:36 -0500"
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "published": "Thu, 17 Dec 2026 06:19:46 -0500"
     }
   ]
 }
