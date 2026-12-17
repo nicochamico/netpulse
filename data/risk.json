@@ -1,7 +1,7 @@
 {
   "source": "NetPulse calculated risk score",
   "status": "live",
-  "last_success": "2026-12-17T20:56:19.663933+00:00",
+  "last_success": "2026-12-17T22:57:53.029559+00:00",
   "score": 41,
   "label": "MEDIUM RISK",
   "trend": "+0",
