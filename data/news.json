@@ -1,8 +1,26 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-18T00:13:39.749558+00:00",
+  "last_success": "2026-12-18T06:12:19.117557+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "published": "Fri, 18 Dec 2026 10:51:43 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "published": "Fri, 18 Dec 2026 10:51:26 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "published": "Fri, 18 Dec 2026 10:48:19 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
@@ -20,24 +38,6 @@
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
       "published": "Thu, 17 Dec 2026 20:25:00 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "published": "Thu, 17 Dec 2026 20:19:19 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "published": "Thu, 17 Dec 2026 19:54:20 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "published": "Thu, 17 Dec 2026 19:21:19 +0530"
     },
     {
       "source": "BleepingComputer",
