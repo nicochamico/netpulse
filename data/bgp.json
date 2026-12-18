@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:16:01.696580+00:00",
+  "generated_at": "2026-12-18T15:12:49.056988+00:00",
   "source": "RIPEstat (looking-glass, rpki-validation, bgp-updates, as-overview)",
   "watchlist_size": 2,
   "anomalies": 0,
@@ -19,13 +19,34 @@
       "rpki": "valid",
       "updates_24h": {
         "announcements": 120,
-        "withdrawals": 0
+        "withdrawals": 2
       },
-      "updates_per_peer": 0.33,
-      "peers_visible": 364,
+      "updates_per_peer": 0.34,
+      "peers_visible": 363,
       "is_security_anomaly": false,
       "severity": 0,
-      "ts": "2026-12-18T08:16:01.696491+00:00"
+      "ts": "2026-12-18T15:12:49.056931+00:00"
+    },
+    {
+      "event": "OK",
+      "prefix": "8.8.8.0/24",
+      "origin_asn": 15169,
+      "origins_seen": [
+        15169
+      ],
+      "name": "Google DNS",
+      "holder": "GOOGLE - Google LLC",
+      "status": "OK",
+      "rpki": "valid",
+      "updates_24h": {
+        "announcements": 108,
+        "withdrawals": 1
+      },
+      "updates_per_peer": 0.3,
+      "peers_visible": 363,
+      "is_security_anomaly": false,
+      "severity": 0,
+      "ts": "2026-12-18T15:12:29.258763+00:00"
     }
   ]
 }

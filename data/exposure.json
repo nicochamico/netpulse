@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:16:02.659805+00:00",
+  "generated_at": "2026-12-18T15:12:49.697190+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -19,12 +19,12 @@
       "risky_ports": [],
       "vulns": [],
       "tags": [
-        "http3",
         "pqc"
       ],
       "hostnames": [
-        "wireless-webauth.nexworks.com",
-        "one.one.one.one"
+        "rvwireless.redventures.com",
+        "one.one.one.one",
+        "guestwebauth.regeneron.com"
       ]
     },
     {
