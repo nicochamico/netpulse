@@ -1,7 +1,7 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-18T18:38:05.023343+00:00",
+  "last_success": "2026-12-18T22:37:37.066860+00:00",
   "items": [
     {
       "source": "The Hacker News",
@@ -41,6 +41,24 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "published": "Fri, 18 Dec 2026 16:11:31 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "published": "Fri, 18 Dec 2026 15:12:09 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "published": "Fri, 18 Dec 2026 14:54:51 -0500"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "published": "Fri, 18 Dec 2026 10:00:10 -0500"
@@ -56,24 +74,6 @@
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
       "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
       "published": "Fri, 18 Dec 2026 05:20:40 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "published": "Fri, 18 Dec 2026 04:16:32 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "1Password links November security breach to fake job interview",
-      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "published": "Fri, 18 Dec 2026 03:13:51 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "published": "Thu, 17 Dec 2026 15:19:23 -0500"
     }
   ]
 }

@@ -1,9 +1,25 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-18T18:38:05.023343+00:00",
+  "last_success": "2026-12-18T22:37:37.066860+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Government & Defense",
+      "attackdate": "2026-12-18T17:15:37.029648+00:00",
+      "claim_url": "",
+      "country": "US",
+      "data_size": null,
+      "description": "City & County of Honolulu, Hawaii is the consolidated city and county government for the State of Hawaii’s capital and the island of Oʻahu, including the City of Honolulu and several outlying islands. It operates as a local government agency with a mayor and council, providing public safety, planning, infrastructure, parks, environmental services, and resident programs such as driver licensing and motor vehicle registration.",
+      "discovered": "2026-12-18T17:15:38.086881+00:00",
+      "domain": "www.honolulu.gov",
+      "group": "Shiba",
+      "press": null,
+      "ransom": null,
+      "screenshot": "",
+      "url": "https://www.ransomware.live/id/Q2l0eSBBbmQgQ291bnR5IE9mIEhvbm9sdWx1QFNoaWJh",
+      "victim": "City And County Of Honolulu"
+    },
     {
       "activity": "Healthcare",
       "attackdate": "2026-12-18T14:20:11.261206+00:00",
@@ -307,22 +323,6 @@
       "screenshot": "https://images.ransomware.live/victims/fd4b6ee5168b4456a649d0cb8188310a.png",
       "url": "https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA==",
       "victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)"
-    },
-    {
-      "activity": "Manufacturing",
-      "attackdate": "2026-12-18T01:10:35.008063+00:00",
-      "claim_url": "http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/company/batadaj/",
-      "country": "BR",
-      "data_size": null,
-      "description": "Data is being prepared for publication.",
-      "discovered": "2026-12-18T01:10:47.081561+00:00",
-      "domain": "",
-      "group": "medusalocker",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/8d2429ea60668fe5014cc60a5be71a56.png",
-      "url": "https://www.ransomware.live/id/SG9tIE1hc3RlciBFcXVpcGFtZW50b3MgRGUgU2VndXJhbmNhIEx0ZGFAbWVkdXNhbG9ja2Vy",
-      "victim": "Hom Master Equipamentos De Seguranca Ltda"
     }
   ]
 }
