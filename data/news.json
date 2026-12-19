@@ -1,8 +1,20 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-19T01:53:18.031068+00:00",
+  "last_success": "2026-12-19T07:26:15.483358+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "published": "Sat, 19 Dec 2026 12:27:04 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "published": "Sat, 19 Dec 2026 12:19:06 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -26,18 +38,6 @@
       "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
       "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
       "published": "Fri, 18 Dec 2026 17:07:38 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "published": "Fri, 18 Dec 2026 16:55:19 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "published": "Fri, 18 Dec 2026 16:43:35 +0530"
     },
     {
       "source": "BleepingComputer",
