@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:44:23.339721+00:00",
+  "generated_at": "2026-12-19T21:44:12.490422+00:00",
   "source": "RIPEstat (looking-glass, rpki-validation, bgp-updates, as-overview)",
   "watchlist_size": 2,
   "anomalies": 0,
@@ -14,18 +14,18 @@
         13335
       ],
       "name": "Cloudflare",
-      "holder": "AS13335",
+      "holder": "CLOUDFLARENET - Cloudflare, Inc.",
       "status": "OK",
       "rpki": "valid",
       "updates_24h": {
-        "announcements": 59,
-        "withdrawals": 2
+        "announcements": 37,
+        "withdrawals": 0
       },
-      "updates_per_peer": 0.17,
-      "peers_visible": 362,
+      "updates_per_peer": 0.1,
+      "peers_visible": 364,
       "is_security_anomaly": false,
       "severity": 0,
-      "ts": "2026-12-19T18:44:23.339636+00:00"
+      "ts": "2026-12-19T21:44:12.490396+00:00"
     },
     {
       "event": "OK",
@@ -39,14 +39,14 @@
       "status": "OK",
       "rpki": "valid",
       "updates_24h": {
-        "announcements": 33,
+        "announcements": 24,
         "withdrawals": 1
       },
-      "updates_per_peer": 0.09,
-      "peers_visible": 362,
+      "updates_per_peer": 0.07,
+      "peers_visible": 364,
       "is_security_anomaly": false,
       "severity": 0,
-      "ts": "2026-12-19T18:43:55.582972+00:00"
+      "ts": "2026-12-19T21:44:08.657895+00:00"
     }
   ]
 }
