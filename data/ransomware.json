@@ -1,9 +1,41 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-19T07:26:15.483358+00:00",
+  "last_success": "2026-12-19T13:50:05.879378+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Energy & Utilities",
+      "attackdate": "2026-12-19T09:24:14.957885+00:00",
+      "claim_url": "http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies",
+      "country": "US",
+      "data_size": null,
+      "description": "Energy",
+      "discovered": "2026-12-19T09:24:47.005951+00:00",
+      "domain": "",
+      "group": "Falcon",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png",
+      "url": "https://www.ransomware.live/id/SGlsY29ycCBFbmVyZ3kgQ29tcGFueUBGYWxjb24=",
+      "victim": "Hilcorp Energy Company"
+    },
+    {
+      "activity": "Energy & Utilities",
+      "attackdate": "2026-12-19T09:23:23.880553+00:00",
+      "claim_url": "http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies",
+      "country": "CH",
+      "data_size": null,
+      "description": "Energy - (NYSE: RIG)",
+      "discovered": "2026-12-19T09:23:55.975138+00:00",
+      "domain": "",
+      "group": "Falcon",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png",
+      "url": "https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u",
+      "victim": "Transocean Ltd"
+    },
     {
       "activity": "Professional Services",
       "attackdate": "2026-12-19T02:52:17.706831+00:00",
@@ -51,6 +83,22 @@
       "screenshot": "https://images.ransomware.live/victims/260198f62f4cd3e9bee826d0ff0bee1e.png",
       "url": "https://www.ransomware.live/id/UmVkYWN0ZWRASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg==",
       "victim": "Redacted"
+    },
+    {
+      "activity": "Government & Defense",
+      "attackdate": "2026-12-19T00:00:00+00:00",
+      "claim_url": "https://ezvw4idjvv6yr3jyp6erripods5opasz6fsxzgxpg7kmmbzpvnpxhzqd.onion/f/33f97efb05a9e171d16e00fb",
+      "country": "US",
+      "data_size": null,
+      "description": "Status: Pending | Data size: 7.7 MB",
+      "discovered": "2026-12-19T04:02:11.375310+00:00",
+      "domain": "",
+      "group": "TheCabal",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/63a20aa08d5334180be94f32cebb11fc.png",
+      "url": "https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA==",
+      "victim": "USPS — Sample Pack (10 datasets)"
     },
     {
       "activity": "Retail & E-Commerce",
@@ -275,54 +323,6 @@
       "screenshot": "https://images.ransomware.live/victims/3fc7af7673b78f7c6bfee83b25285e93.png",
       "url": "https://www.ransomware.live/id/SVQgSW5mcmFzdHJ1Y3R1cmUgTW9uaXRvcmluZyBBcmNoaXZlQG1lZHVzYWxvY2tlcg==",
       "victim": "IT Infrastructure Monitoring Archive"
-    },
-    {
-      "activity": "Not Found",
-      "attackdate": "2026-12-18T07:41:22.885198+00:00",
-      "claim_url": "http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/company/badauau/",
-      "country": "",
-      "data_size": null,
-      "description": "A mixed collection of business documents stored on a file server, including PDFs, spreadsheets, XML fiscal documents, and email messages. Filenames suggest invoices, orders, and financial records from multiple sources.",
-      "discovered": "2026-12-18T07:41:35.221074+00:00",
-      "domain": "",
-      "group": "medusalocker",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/f97897cc0836700b9516d7535ecc2ffe.png",
-      "url": "https://www.ransomware.live/id/RmlsZSBzZXJ2ZXIgZG9jdW1lbnQgZHVtcEBtZWR1c2Fsb2NrZXI=",
-      "victim": "File server document dump"
-    },
-    {
-      "activity": "Financial Services",
-      "attackdate": "2026-12-18T07:30:31.979232+00:00",
-      "claim_url": "http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/company/balaqah/",
-      "country": "ES",
-      "data_size": null,
-      "description": "Spanish banking group providing retail banking services including account management, lending, and financial services for individual customers and small businesses. The archive contains documents from May 2017 including bank transfers, financial statements, and administrative communications.",
-      "discovered": "2026-12-18T07:30:47.745507+00:00",
-      "domain": "",
-      "group": "medusalocker",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/3cce47d6a4ab4bbe756a2245ea77df8e.png",
-      "url": "https://www.ransomware.live/id/SWJlcmNhamEgQmFuY28gUy5BQG1lZHVzYWxvY2tlcg==",
-      "victim": "Ibercaja Banco S.A"
-    },
-    {
-      "activity": "Education",
-      "attackdate": "2026-12-18T06:59:00+00:00",
-      "claim_url": "",
-      "country": "BE",
-      "data_size": null,
-      "description": "About ISSeP\r\n\r\nISSeP (Scientific Institute of Public Service) is a public scientific and technical research institute based in Liège, Wallonia, Belgium.\r\n\r\nEstablished in 1990, ISSeP is a leading regional reference laboratory specialising in environmental monitoring, scientific research, risk assessment and prevention.\r\n\r\nThe institute provides scientific and technical expertise to the Walloon Regional Government, private companies, municipalities and individuals.\r\n\r\nMain Areas of Activity\r\nEnvironmental Monitoring: Monitoring and analysing air, water, soil, waste and sediments.\r\nLaboratory Testing and Analysis: Conducting scientific measurements, laboratory testing and environmental assessments.\r\nRisk Assessment and Prevention: Identifying and evaluating industrial, environmental and public health risks.\r\nResearch and Development: Developing scientific methods, technologies and innovative solutions for environmental protection.\r\nEnvironmental Data and Expertise: Collecting, processing and providing reliable environmental information to support decision-making.\r\nExpertise and Quality Standards\r\n\r\nISSeP is recognised as a reference laboratory for Wallonia and has been accredited under ISO/IEC 17025 since 1997.\r\n\r\nThe institute brings together specialists in environmental science, laboratory analysis, field measurements, digital modelling and geospatial data.\r\n\r\nOrganisation Details\r\nName: Institut Scientifique de Service Public (ISSeP)\r\nCountry: Belgium\r\nRegion: Wallonia\r\nHeadquarters: Rue du Chéra 200, 4000 Liège, Belgium\r\nOrganisation Type: Public Administration / Public Scientific Institute\r\nCompany Registration Number: 0241.530.493\r\n\r\nMission: To contribute to a healthier and safer environment through scientific expertise, reliable measurements, research and environmental risk prevention.\r\n\r\n**We took about 200GB of important personal data from them.**",
-      "discovered": "2026-12-18T08:11:06.002049+00:00",
-      "domain": "issep.be",
-      "group": "incransom",
-      "press": null,
-      "ransom": null,
-      "screenshot": "",
-      "url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
-      "victim": "issep.be"
     }
   ]
 }
