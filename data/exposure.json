@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:29:46.211582+00:00",
+  "generated_at": "2026-12-19T18:44:24.234133+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -13,7 +13,6 @@
         443,
         2082,
         2087,
-        2095,
         8080
       ],
       "risky_ports": [],
@@ -22,9 +21,9 @@
         "pqc"
       ],
       "hostnames": [
-        "rvwireless.redventures.com",
+        "jcpwifi.jcpenney.com",
         "one.one.one.one",
-        "guestwebauth.regeneron.com"
+        "wlc.cabq.gov"
       ]
     },
     {
