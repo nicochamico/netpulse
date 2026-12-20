@@ -1,9 +1,25 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-19T21:52:26.705624+00:00",
+  "last_success": "2026-12-20T00:26:58.618841+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Professional Services",
+      "attackdate": "2026-12-19T20:16:12.826926+00:00",
+      "claim_url": "",
+      "country": "",
+      "data_size": null,
+      "description": "[AI generated] N/A\n\nI don't have verified, factual information about a specific company called \"W_______ Law Firm\" since the name is partially redacted/anonymized and doesn't correspond to a specific, identifiable organization I can confirm details about. Providing a description would risk fabricating information about a real or fictional entity.\n\nIf you can provide the full, unredacted company name, I'd be glad to help compile factual information about it, provided it's a legitimate, identifiable entity with publicly available details.",
+      "discovered": "2026-12-19T20:16:16.264024+00:00",
+      "domain": "",
+      "group": "Sub-Rosa",
+      "press": null,
+      "ransom": null,
+      "screenshot": "",
+      "url": "https://www.ransomware.live/id/V19fX19fX18gTGF3IEZpcm1AU3ViLVJvc2E=",
+      "victim": "W_______ Law Firm"
+    },
     {
       "activity": "Not Found",
       "attackdate": "2026-12-19T15:13:52.708984+00:00",
@@ -307,22 +323,6 @@
       "screenshot": "https://images.ransomware.live/victims/fe23c37453d6753d2484f6d08c66f31d.png",
       "url": "https://www.ransomware.live/id/TmFuYyBDb250YWJpbGlkYWRlQHJoeXNpZGE=",
       "victim": "Nanc Contabilidade"
-    },
-    {
-      "activity": "Financial Services",
-      "attackdate": "2026-12-18T07:42:59.008226+00:00",
-      "claim_url": "http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/company/baeaqab/",
-      "country": "US",
-      "data_size": null,
-      "description": "A collection of real estate lending and mortgage documents including lease agreements, bank statements, tax returns, appraisals, and loan-related correspondence, primarily for properties and borrowers in Hawaii.",
-      "discovered": "2026-12-18T07:43:14.008451+00:00",
-      "domain": "",
-      "group": "medusalocker",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/90d3260960eeda602cf17447231b1221.png",
-      "url": "https://www.ransomware.live/id/SGF3YWlpIFJlYWwgRXN0YXRlIExvYW4gRG9jdW1lbnQgQXJjaGl2ZUBtZWR1c2Fsb2NrZXI=",
-      "victim": "Hawaii Real Estate Loan Document Archive"
     }
   ]
 }
