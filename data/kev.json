@@ -1,7 +1,7 @@
 {
   "source": "CISA KEV + FIRST EPSS",
   "status": "fresh",
-  "last_success": "2026-12-20T11:37:15.682944+00:00",
+  "last_success": "2026-12-20T16:48:23.202892+00:00",
   "count": 1861,
   "items": [
     {
@@ -20,7 +20,7 @@
         "CWE-863"
       ],
       "epss": 0.00801,
-      "epss_percentile": 0.58433
+      "epss_percentile": 0.58456
     },
     {
       "cveID": "CVE-2026-152079",
@@ -38,7 +38,7 @@
         "CWE-78"
       ],
       "epss": 0.03502,
-      "epss_percentile": 0.89773
+      "epss_percentile": 0.89781
     },
     {
       "cveID": "CVE-2026-146888",
@@ -56,7 +56,7 @@
         "CWE-78"
       ],
       "epss": 0.03068,
-      "epss_percentile": 0.88329
+      "epss_percentile": 0.88337
     },
     {
       "cveID": "CVE-2026-146879",
@@ -74,7 +74,7 @@
         "CWE-798"
       ],
       "epss": 0.01572,
-      "epss_percentile": 0.76743
+      "epss_percentile": 0.76755
     },
     {
       "cveID": "CVE-2026-146868",
@@ -92,7 +92,7 @@
         "CWE-434"
       ],
       "epss": 0.02095,
-      "epss_percentile": 0.8267
+      "epss_percentile": 0.82679
     },
     {
       "cveID": "CVE-2026-146859",
@@ -110,7 +110,7 @@
         "CWE-78"
       ],
       "epss": 0.03403,
-      "epss_percentile": 0.89478
+      "epss_percentile": 0.89487
     },
     {
       "cveID": "CVE-2026-146857",
@@ -128,7 +128,7 @@
         "CWE-89"
       ],
       "epss": 0.01649,
-      "epss_percentile": 0.77819
+      "epss_percentile": 0.77831
     },
     {
       "cveID": "CVE-2026-155117",
@@ -146,7 +146,7 @@
         "CWE-426"
       ],
       "epss": 0.00601,
-      "epss_percentile": 0.50332
+      "epss_percentile": 0.50356
     },
     {
       "cveID": "CVE-2026-155111",
@@ -164,7 +164,7 @@
         "CWE-1188"
       ],
       "epss": 0.01642,
-      "epss_percentile": 0.7773
+      "epss_percentile": 0.77741
     },
     {
       "cveID": "CVE-2026-155112",
@@ -182,7 +182,7 @@
         "CWE-78"
       ],
       "epss": 0.03215,
-      "epss_percentile": 0.88856
+      "epss_percentile": 0.88862
     }
   ]
 }

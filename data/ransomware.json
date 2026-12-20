@@ -1,9 +1,41 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-20T11:37:15.682944+00:00",
+  "last_success": "2026-12-20T16:48:23.202892+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Technology",
+      "attackdate": "2026-12-20T11:40:00+00:00",
+      "claim_url": "http://lockbitapt67g6rwzjbcxnww5efpg4qok6vpfeth7wx3okj52ks4wtad.onion/post/004a41c056d34135c64cf61dba63684c",
+      "country": "",
+      "data_size": null,
+      "description": "We partner with B2B companies at the inflection point from startup to expansion.",
+      "discovered": "2026-12-20T11:46:59.375735+00:00",
+      "domain": "catalyst.com",
+      "group": "lockbit5",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/2d3e868d81f0b25f44cbf007c1febc93.png",
+      "url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1",
+      "victim": "catalyst.com"
+    },
+    {
+      "activity": "Hospitality",
+      "attackdate": "2026-12-20T10:09:27.229640+00:00",
+      "claim_url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=348",
+      "country": "AT",
+      "data_size": null,
+      "description": "Hotel Central GmbH Passports and ID cards of the whole family: Martin (1961), Anita (1960),Jil (1997), Mark (1991), Daniel (Serbia), Peter (1999); plus the childIda's medical record.Staff passports (Bosnia, Hungary, Slovakia, Romania) and contracts.Guest database: 19,504 records (name, e-mail, segment) plus an extendednewsletter list with phones, addresses and dates of birth.Password list for about 60 services (Booking.com, Expedia, Hogast,HOBEX, Card Complete, Google, Dropbox, AMS, banking portals).Finance: tax payment advices (VAT, payroll tax, corporate tax, OGK),invoices, reminders, inventory, local-tax night settlements.Guest credit cards with full number and expiry (since 2011).    More",
+      "discovered": "2026-12-20T10:09:50.406573+00:00",
+      "domain": "",
+      "group": "rhysida",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/730a0030b87b36a103fc9a9b75b467db.png",
+      "url": "https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE=",
+      "victim": "Hotel Central GmbH"
+    },
     {
       "activity": "Financial Services",
       "attackdate": "2026-12-20T06:29:58.328205+00:00",
@@ -291,38 +323,6 @@
       "screenshot": "",
       "url": "https://www.ransomware.live/id/VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU=",
       "victim": "UCA General Insurance Services, Inc."
-    },
-    {
-      "activity": "Transportation",
-      "attackdate": "2026-12-19T00:00:00+00:00",
-      "claim_url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/gojitsu/",
-      "country": "",
-      "data_size": "2.4 GB",
-      "description": "Jitsu (formerly AxleHire) US last-mile delivery carrier rebranded in 2024, running parcels for HelloFresh, EveryPlate, Factor 75 and similar brands out of its own routing and tracking stack.\r\n\r\nWe hold the live tracking database: 3,377,644 shipment records. 1,168,479 with exact street, apartment number and full mobile number, the rest with city, ZIP and coordinates; plus order IDs, masked emails, two years of delivery dates and doorstep photos.\r\n\r\nAsking $475,000(BTC/XMR) to make it disappear.\r\n\r\nEmail: meowxrahh@riseup.net\r\n\r\nFollow the instructions sent via email.\r\n\r\nSession: 05eee40acad3303b1cd00a217afeafc3c3ed08eab8a92959a070eaa8b6ac483a5a [Sector: Transportation]",
-      "discovered": "2026-12-20T02:22:51.310654+00:00",
-      "domain": "gojitsu.com",
-      "group": "emperador",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/de9bda7a68730f65a2227813e58e8b8e.png",
-      "url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I=",
-      "victim": "GoJitsu"
-    },
-    {
-      "activity": "Other",
-      "attackdate": "2026-12-19T00:00:00+00:00",
-      "claim_url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=165bf9cd-449e-4b34-9b81-6987ed41373d",
-      "country": "FR",
-      "data_size": null,
-      "description": "N/A",
-      "discovered": "2026-12-19T23:16:24.292146+00:00",
-      "domain": "www.oph-aubervilliers.fr",
-      "group": "qilin",
-      "press": null,
-      "ransom": null,
-      "screenshot": "",
-      "url": "https://www.ransomware.live/id/T2ZmaWNlIFB1YmxpYyBkZSBsJ0hhYml0YXQgZCdBdWJlcnZpbGxpZXJzQHFpbGlu",
-      "victim": "Office Public de l'Habitat d'Aubervilliers"
     }
   ]
 }
