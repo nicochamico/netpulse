@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:01:22.837850+00:00",
+  "generated_at": "2026-12-20T10:50:28.259581+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -21,9 +21,9 @@
         "pqc"
       ],
       "hostnames": [
-        "jcpwifi.jcpenney.com",
+        "wifipw.smit.ee",
         "one.one.one.one",
-        "wlc.cabq.gov"
+        "wlc100.cabq.gov"
       ]
     },
     {
