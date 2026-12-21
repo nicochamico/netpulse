@@ -1,7 +1,7 @@
 {
   "source": "NetPulse calculated risk score",
   "status": "live",
-  "last_success": "2026-12-21T18:40:48.676825+00:00",
+  "last_success": "2026-12-21T23:26:35.023739+00:00",
   "score": 8,
   "label": "LOW RISK",
   "trend": "+0",
