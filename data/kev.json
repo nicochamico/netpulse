@@ -1,7 +1,7 @@
 {
   "source": "CISA KEV + FIRST EPSS",
   "status": "fresh",
-  "last_success": "2026-12-21T06:51:21.321452+00:00",
+  "last_success": "2026-12-21T16:36:35.542067+00:00",
   "count": 1861,
   "items": [
     {
@@ -19,8 +19,8 @@
       "cwes": [
         "CWE-863"
       ],
-      "epss": 0.00801,
-      "epss_percentile": 0.58456
+      "epss": 0.01124,
+      "epss_percentile": 0.67986
     },
     {
       "cveID": "CVE-2026-152079",
@@ -38,7 +38,7 @@
         "CWE-78"
       ],
       "epss": 0.03502,
-      "epss_percentile": 0.89781
+      "epss_percentile": 0.89787
     },
     {
       "cveID": "CVE-2026-146888",
@@ -55,8 +55,8 @@
       "cwes": [
         "CWE-78"
       ],
-      "epss": 0.03068,
-      "epss_percentile": 0.88337
+      "epss": 0.0408,
+      "epss_percentile": 0.91225
     },
     {
       "cveID": "CVE-2026-146879",
@@ -74,7 +74,7 @@
         "CWE-798"
       ],
       "epss": 0.01572,
-      "epss_percentile": 0.76755
+      "epss_percentile": 0.76767
     },
     {
       "cveID": "CVE-2026-146868",
@@ -92,7 +92,7 @@
         "CWE-434"
       ],
       "epss": 0.02095,
-      "epss_percentile": 0.82679
+      "epss_percentile": 0.82689
     },
     {
       "cveID": "CVE-2026-146859",
@@ -110,7 +110,7 @@
         "CWE-78"
       ],
       "epss": 0.03403,
-      "epss_percentile": 0.89487
+      "epss_percentile": 0.89492
     },
     {
       "cveID": "CVE-2026-146857",
@@ -128,7 +128,7 @@
         "CWE-89"
       ],
       "epss": 0.01649,
-      "epss_percentile": 0.77831
+      "epss_percentile": 0.77842
     },
     {
       "cveID": "CVE-2026-155117",
@@ -145,8 +145,8 @@
       "cwes": [
         "CWE-426"
       ],
-      "epss": 0.00601,
-      "epss_percentile": 0.50356
+      "epss": 0.00642,
+      "epss_percentile": 0.52408
     },
     {
       "cveID": "CVE-2026-155111",
@@ -163,8 +163,8 @@
       "cwes": [
         "CWE-1188"
       ],
-      "epss": 0.01642,
-      "epss_percentile": 0.77741
+      "epss": 0.01771,
+      "epss_percentile": 0.79372
     },
     {
       "cveID": "CVE-2026-155112",
@@ -181,8 +181,8 @@
       "cwes": [
         "CWE-78"
       ],
-      "epss": 0.03215,
-      "epss_percentile": 0.88862
+      "epss": 0.03292,
+      "epss_percentile": 0.89142
     }
   ]
 }

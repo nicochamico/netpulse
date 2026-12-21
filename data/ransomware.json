@@ -1,30 +1,46 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-21T06:51:21.321452+00:00",
+  "last_success": "2026-12-21T16:36:35.542067+00:00",
   "count": 100,
   "items": [
     {
-      "activity": "Other",
-      "attackdate": "2026-12-21T01:28:22.003000+00:00",
-      "claim_url": "http://blackxppq2jvqyg4slyg3sbszv7ib2avaaycvhff5qipgdoepqi57xyd.onion/target/6b2880b3002861531cd1b91c",
-      "country": "US",
+      "activity": "Hospitality",
+      "attackdate": "2026-12-21T09:44:16.469558+00:00",
+      "claim_url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=343",
+      "country": "",
       "data_size": null,
-      "description": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a specific company named \"Newbern.\" This name could refer to multiple small or private entities, and without more context (such as a specific location, industry sector, or associated website), I cannot provide an accurate factual description without risking inaccuracy or fabrication.",
-      "discovered": "2026-12-21T01:58:25.211865+00:00",
-      "domain": "newbern.org",
-      "group": "Black X",
+      "description": "Running Creek Casino 249,507 files, 1.20 TB33,502 scanned identity documents of players: California driver licences, state and tribalID cards, passports. Each scan shows the face, full name, address, date of birth, documentnumber and expiry date.7,419 IRS Form W-2G jackpot forms (winnings of $1,200 and more) for 2,261 people, total$19,303,592.79. 7,077 forms contain a full nine-digit Social Security Number, plus thedriver licence number and the home address.25,137 player records with home address, date of birth, telephone, visit history and theamount won or lost. Total player value in the database: $16.52 million.35,000+ photographs of players' faces, linked to the same account numbers.A marketing contact list straight from the player system: 957 e-mail addresses and 197 phonenumbers of the most valuable players, with lifetime turnover (one account, 1821595436, shows$1,281,452.80), tier, date of birth and number of visits.Staff data: the 2024 employee roster, the 2026 CasinoTrac user listAudit and compliance material55 verbatim transcripts of the Habematolel Tribal Gaming Commission meetings for 2025-2026Tribal government documents: Executive Council minutes and resolutions 2013-2024, socialprogram manuals, child-care licensing ordinance, ICWA guardianship resolutions (data ofminors), grant and loan files, bank account resolutions with account numbers and signatories.Personal financial documents of executivesVendor and partner contracts: IGT, Light & Wonder (SG/WMS), Aristocrat, Konami, Ainsworth,Everi, Maxxess, Micros, Sysco, Mission Linen, Loomis, Shift4, Paycom, REDW LLC, Global MusicRights, Canon, Ricoh, Umpqua Bank.    More",
+      "discovered": "2026-12-21T09:44:45.851961+00:00",
+      "domain": "runningcreekcasino.com",
+      "group": "rhysida",
       "press": null,
       "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/bb455c9c05639a57d50149f4a08eb3b9.png",
-      "url": "https://www.ransomware.live/id/bmV3YmVybkBCbGFjayBY",
-      "victim": "newbern"
+      "screenshot": "https://images.ransomware.live/victims/f4cea20bc67dbdbd6ac281ad9d6bb2a5.png",
+      "url": "https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ==",
+      "victim": "Running Creek Casino"
+    },
+    {
+      "activity": "Transportation",
+      "attackdate": "2026-12-21T07:45:13.447840+00:00",
+      "claim_url": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/97/royal-boskalis-bv-origin-sdj-design-engineering-limited",
+      "country": "NL",
+      "data_size": null,
+      "description": "Boskalis is a Dutch global leader in dredging and marine services, headquartered in Papendrecht. Founded in 1910, it employs ~11,000 people and operates a fleet of ~400 vessels in 70 countries. Activities: dredging and port construction, land reclamation and coastal protection, offshore energy (wind, oil and gas), marine transport and installation, and emergency response and salvage through SMIT and Smit Lamnalco.*once the timer expires, the files will be available for sale — submit your request to the operator*all documents, projects and data were obtained by breaching SDJ's systems. https://www.boskalis.com",
+      "discovered": "2026-12-21T08:45:37.113242+00:00",
+      "domain": "boskalis.com",
+      "group": "spacebears",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/8d5cffee807ec53a2d578a8bb2ebea2f.png",
+      "url": "https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM=",
+      "victim": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)"
     },
     {
       "activity": "Healthcare",
       "attackdate": "2026-12-21T01:12:13.283688+00:00",
       "claim_url": "",
-      "country": "",
+      "country": "US",
       "data_size": null,
       "description": "Vision Infonet Inc. is an Illinois-based provider of cutting-edge technologies and services for the healthcare industry. Our medical transcription, medical coding, medical billing, Electronic Medical Records (EHR), Paperless Office System implementation, and other back-office services assure maximum profit for practices as small as one doctor to as large as a hospital group with four hundred or more physicians.",
       "discovered": "2026-12-21T01:12:14.187777+00:00",
@@ -37,7 +53,7 @@
       "victim": "MDCARE Vision Infonet"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T01:08:27.848188+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -53,7 +69,7 @@
       "victim": "Company #424"
     },
     {
-      "activity": "Not Found",
+      "activity": "Financial Services",
       "attackdate": "2026-12-21T01:07:51.760101+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -69,7 +85,7 @@
       "victim": "Company #423"
     },
     {
-      "activity": "Not Found",
+      "activity": "Government & Defense",
       "attackdate": "2026-12-21T01:07:03.247218+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "VN",
@@ -85,7 +101,7 @@
       "victim": "Company #422"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T01:06:26.987731+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "ZA",
@@ -101,7 +117,7 @@
       "victim": "Company #421"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T01:05:50.710570+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "BR",
@@ -117,7 +133,7 @@
       "victim": "Company #420"
     },
     {
-      "activity": "Not Found",
+      "activity": "Financial Services",
       "attackdate": "2026-12-21T01:05:10.043704+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "BE",
@@ -133,7 +149,7 @@
       "victim": "Company #419"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T01:04:31.879296+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "DE",
@@ -149,7 +165,7 @@
       "victim": "Company #418"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T01:03:37.904906+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "AR",
@@ -165,7 +181,7 @@
       "victim": "Company #417"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T01:03:00.803738+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -181,7 +197,7 @@
       "victim": "Company #416"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T01:01:45.481916+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -197,7 +213,7 @@
       "victim": "Company #415"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T01:01:01.588945+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -214,22 +230,6 @@
     },
     {
       "activity": "Healthcare",
-      "attackdate": "2026-12-21T01:01:00+00:00",
-      "claim_url": "http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion",
-      "country": "BR",
-      "data_size": null,
-      "description": "Password to the 7z archives is whitearmor",
-      "discovered": "2026-12-21T02:31:23.251132+00:00",
-      "domain": "",
-      "group": "Whitearmor",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png",
-      "url": "https://www.ransomware.live/id/Q2xpY2tidXMgJiBIb3NwaXRhbCBBbGJlcnQgRWluc3RlaW5AV2hpdGVhcm1vcg==",
-      "victim": "Clickbus & Hospital Albert Einstein"
-    },
-    {
-      "activity": "Not Found",
       "attackdate": "2026-12-21T00:59:48.480263+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -245,7 +245,7 @@
       "victim": "Company #413"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T00:59:06.109421+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -261,7 +261,7 @@
       "victim": "Company #412"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T00:58:21.931978+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -277,7 +277,7 @@
       "victim": "Company #411"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T00:57:42.065108+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -293,7 +293,7 @@
       "victim": "Company #410"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T00:57:03.319148+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
@@ -309,7 +309,7 @@
       "victim": "Company #409"
     },
     {
-      "activity": "Not Found",
+      "activity": "Healthcare",
       "attackdate": "2026-12-21T00:56:26.852041+00:00",
       "claim_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
       "country": "US",
