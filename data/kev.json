@@ -1,16 +1,52 @@
 {
   "source": "CISA KEV + FIRST EPSS",
   "status": "fresh",
-  "last_success": "2026-12-22T13:28:17.461213+00:00",
-  "count": 1861,
+  "last_success": "2026-12-22T20:11:45.393458+00:00",
+  "count": 1863,
   "items": [
+    {
+      "cveID": "CVE-2026-138442",
+      "vendorProject": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2026-12-25",
+      "knownRansomwareCampaignUse": "Unknown",
+      "forensicTriage": "Yes",
+      "notes": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "cwes": [
+        "CWE-470"
+      ],
+      "epss": 0.01582,
+      "epss_percentile": 0.7693
+    },
+    {
+      "cveID": "CVE-2026-145459",
+      "vendorProject": "Apple",
+      "product": "iOS and iPadOS",
+      "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "dueDate": "2026-12-25",
+      "knownRansomwareCampaignUse": "Unknown",
+      "forensicTriage": "Yes",
+      "notes": "https://support.apple.com/en-us/150281 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "cwes": [
+        "CWE-89"
+      ],
+      "epss": 0.00355,
+      "epss_percentile": 0.30893
+    },
     {
       "cveID": "CVE-2026-152070",
       "vendorProject": "Acronis",
       "product": "Acronis Backup",
       "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
       "dateAdded": "2026-12-18",
-      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "dueDate": "2027-01-01",
       "knownRansomwareCampaignUse": "Unknown",
@@ -19,8 +55,8 @@
       "cwes": [
         "CWE-863"
       ],
-      "epss": 0.01124,
-      "epss_percentile": 0.67986
+      "epss": 0.01,
+      "epss_percentile": 0.64627
     },
     {
       "cveID": "CVE-2026-152079",
@@ -37,8 +73,8 @@
       "cwes": [
         "CWE-78"
       ],
-      "epss": 0.03502,
-      "epss_percentile": 0.89787
+      "epss": 0.03462,
+      "epss_percentile": 0.89681
     },
     {
       "cveID": "CVE-2026-146888",
@@ -55,8 +91,8 @@
       "cwes": [
         "CWE-78"
       ],
-      "epss": 0.0408,
-      "epss_percentile": 0.91225
+      "epss": 0.03843,
+      "epss_percentile": 0.90697
     },
     {
       "cveID": "CVE-2026-146879",
@@ -73,8 +109,8 @@
       "cwes": [
         "CWE-798"
       ],
-      "epss": 0.01572,
-      "epss_percentile": 0.76767
+      "epss": 0.01376,
+      "epss_percentile": 0.7359
     },
     {
       "cveID": "CVE-2026-146868",
@@ -91,8 +127,8 @@
       "cwes": [
         "CWE-434"
       ],
-      "epss": 0.02095,
-      "epss_percentile": 0.82689
+      "epss": 0.02451,
+      "epss_percentile": 0.85276
     },
     {
       "cveID": "CVE-2026-146859",
@@ -109,8 +145,8 @@
       "cwes": [
         "CWE-78"
       ],
-      "epss": 0.03403,
-      "epss_percentile": 0.89492
+      "epss": 0.03163,
+      "epss_percentile": 0.88703
     },
     {
       "cveID": "CVE-2026-146857",
@@ -127,8 +163,8 @@
       "cwes": [
         "CWE-89"
       ],
-      "epss": 0.01649,
-      "epss_percentile": 0.77842
+      "epss": 0.01488,
+      "epss_percentile": 0.75506
     },
     {
       "cveID": "CVE-2026-155117",
@@ -145,44 +181,8 @@
       "cwes": [
         "CWE-426"
       ],
-      "epss": 0.00642,
-      "epss_percentile": 0.52408
-    },
-    {
-      "cveID": "CVE-2026-155111",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "dateAdded": "2026-12-18",
-      "shortDescription": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2026-12-21",
-      "knownRansomwareCampaignUse": "Unknown",
-      "forensicTriage": "Yes",
-      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-      "cwes": [
-        "CWE-1188"
-      ],
-      "epss": 0.01771,
-      "epss_percentile": 0.79372
-    },
-    {
-      "cveID": "CVE-2026-155112",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-18",
-      "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
-      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "dueDate": "2026-12-21",
-      "knownRansomwareCampaignUse": "Unknown",
-      "forensicTriage": "Yes",
-      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-      "cwes": [
-        "CWE-78"
-      ],
-      "epss": 0.03292,
-      "epss_percentile": 0.89142
+      "epss": 0.0057,
+      "epss_percentile": 0.48649
     }
   ]
 }
