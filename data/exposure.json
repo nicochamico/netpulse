@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:06:14.290356+00:00",
+  "generated_at": "2026-12-24T14:51:19.082310+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -21,9 +21,10 @@
         "pqc"
       ],
       "hostnames": [
-        "one.one.one.one",
-        "okguest.oslo.kommune.no",
-        "bld12.conrep.com"
+        "mater.org.au",
+        "hisec.huawei.com",
+        "materguest.mater.org.au",
+        "one.one.one.one"
       ]
     },
     {
