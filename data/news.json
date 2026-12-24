@@ -1,8 +1,26 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-24T09:49:23.130254+00:00",
+  "last_success": "2026-12-24T17:00:03.425945+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "published": "Thu, 24 Dec 2026 21:32:30 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "published": "Thu, 24 Dec 2026 19:39:37 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "published": "Thu, 24 Dec 2026 19:36:20 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -22,22 +40,28 @@
       "published": "Thu, 24 Dec 2026 12:02:03 +0530"
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "published": "Thu, 24 Dec 2026 11:18:28 +0530"
+      "source": "BleepingComputer",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "published": "Thu, 24 Dec 2026 09:00:43 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "published": "Thu, 24 Dec 2026 01:06:16 +0530"
+      "source": "BleepingComputer",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "published": "Thu, 24 Dec 2026 08:02:50 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "published": "Wed, 23 Dec 2026 22:20:51 +0530"
+      "source": "BleepingComputer",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "published": "Thu, 24 Dec 2026 05:50:25 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "published": "Thu, 24 Dec 2026 04:49:51 -0500"
     },
     {
       "source": "BleepingComputer",
@@ -50,30 +74,6 @@
       "title": "Australian agencies pause online services over holidays to thwart hackers",
       "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
       "published": "Wed, 23 Dec 2026 15:19:22 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "published": "Wed, 23 Dec 2026 13:33:14 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "published": "Wed, 23 Dec 2026 12:40:49 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "published": "Wed, 23 Dec 2026 10:00:10 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "published": "Wed, 23 Dec 2026 08:54:39 -0500"
     }
   ]
 }

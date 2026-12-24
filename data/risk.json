@@ -1,13 +1,13 @@
 {
   "source": "NetPulse calculated risk score",
   "status": "live",
-  "last_success": "2026-12-24T14:51:19.113988+00:00",
-  "score": 24,
+  "last_success": "2026-12-24T17:00:08.673555+00:00",
+  "score": 25,
   "label": "LOW RISK",
-  "trend": "+0",
+  "trend": "+1",
   "components": {
     "kev_score": 50,
-    "epss_score": 4.15,
+    "epss_score": 9.12,
     "ransomware_score": 50,
     "bgp_score": 0,
     "noise_score": 5,
