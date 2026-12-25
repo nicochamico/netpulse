@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:46:50.562936+00:00",
+  "generated_at": "2026-12-25T20:25:43.912485+00:00",
   "source": "RIPEstat (looking-glass, rpki-validation, bgp-updates, as-overview)",
   "watchlist_size": 2,
   "anomalies": 0,
@@ -18,14 +18,14 @@
       "status": "OK",
       "rpki": "valid",
       "updates_24h": {
-        "announcements": 57,
+        "announcements": 55,
         "withdrawals": 1
       },
-      "updates_per_peer": 0.16,
+      "updates_per_peer": 0.15,
       "peers_visible": 363,
       "is_security_anomaly": false,
       "severity": 0,
-      "ts": "2026-12-25T14:46:50.562903+00:00"
+      "ts": "2026-12-25T20:25:43.912431+00:00"
     },
     {
       "event": "OK",
@@ -40,13 +40,13 @@
       "rpki": "valid",
       "updates_24h": {
         "announcements": 34,
-        "withdrawals": 3
+        "withdrawals": 2
       },
       "updates_per_peer": 0.1,
       "peers_visible": 363,
       "is_security_anomaly": false,
       "severity": 0,
-      "ts": "2026-12-25T14:46:46.948595+00:00"
+      "ts": "2026-12-25T20:25:40.415180+00:00"
     }
   ]
 }
