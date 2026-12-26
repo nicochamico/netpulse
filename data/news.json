@@ -1,8 +1,14 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-26T02:44:51.627871+00:00",
+  "last_success": "2026-12-26T09:24:55.633873+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "published": "Sat, 26 Dec 2026 12:16:11 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -32,12 +38,6 @@
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
       "published": "Fri, 25 Dec 2026 15:31:01 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "published": "Fri, 25 Dec 2026 14:45:38 +0530"
     },
     {
       "source": "BleepingComputer",
