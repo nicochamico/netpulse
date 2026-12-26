@@ -1,9 +1,41 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-25T22:27:54.834007+00:00",
+  "last_success": "2026-12-26T02:44:51.627871+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Manufacturing",
+      "attackdate": "2026-12-25T18:32:16.303588+00:00",
+      "claim_url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=359",
+      "country": "",
+      "data_size": null,
+      "description": "Krypton Chemists Sales database ZZESBI - 653 customers, 6,696 delivery notes, 33,522 lines, 402 unique e-mails, 40 countries. The whole customer base with contact persons.ERP EQGEST - 10.7 million text rows extracted: customers, orders, e-mail addresses, technical data. Shows who buys what and how much.Price list - 26,106 SKU, 12,908 with a price (distributor and recommended retail, e.g. RAYSTON VR 60 at EUR 52,656).Order book 2026 - 2,110 orders worth EUR 26.37 million; average order EUR 16.3 thousand; peak August 2026 at EUR 6.46 million.Accounting CORUS - legacy format, partially recovered: ledger entries and counterparties.Safety data sheets (FDS/SDS) - 192 PDFs in 20 languages, with product composition and concentration ranges, CAS numbers, UN numbers: reveals the formulation.Technical documentation - ETA certificates, application method statements, HEVEAX training (10 project videos, presentations).Labels and private-label artwork for AXTER and ALLBASE - confirms who manufactures their branded products.    More",
+      "discovered": "2026-12-25T18:32:39.330407+00:00",
+      "domain": "kryptonchemists.com",
+      "group": "rhysida",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/6ed20a8c0b1eb190c907a8010c5804d9.png",
+      "url": "https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh",
+      "victim": "Krypton Chemists"
+    },
+    {
+      "activity": "Professional Services",
+      "attackdate": "2026-12-25T17:42:00+00:00",
+      "claim_url": "",
+      "country": "US",
+      "data_size": null,
+      "description": "Provider of civil engineering services intended to support infrastructure project delivery. The company offers roadway design, site design, grading design, drainage design, traffic signal design, and construction management, thereby enabling public and private agencies to utilize subsurface intelligence and artificial intelligence for smarter planning and stronger designs.",
+      "discovered": "2026-12-25T18:28:32.437706+00:00",
+      "domain": "",
+      "group": "incransom",
+      "press": null,
+      "ransom": null,
+      "screenshot": "",
+      "url": "https://www.ransomware.live/id/ViZBIEluYy5AaW5jcmFuc29t",
+      "victim": "V&A Inc."
+    },
     {
       "activity": "Healthcare",
       "attackdate": "2026-12-25T15:50:24.610102+00:00",
@@ -115,6 +147,22 @@
       "screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png",
       "url": "https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I=",
       "victim": "CSX Group"
+    },
+    {
+      "activity": "Education",
+      "attackdate": "2026-12-25T00:00:00+00:00",
+      "claim_url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=2e202879-635d-43c7-9d92-dcb1cadb49ed",
+      "country": "TW",
+      "data_size": null,
+      "description": "N/A",
+      "discovered": "2026-12-25T21:08:02.943816+00:00",
+      "domain": "esmt.com.tw",
+      "group": "qilin",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/b69d91b9d59a3a6b50ef6b99a1331ff3.png",
+      "url": "https://www.ransomware.live/id/RVNNVCAoaHR0cHM6Ly93d3cuZXNtdC5jb20udHcvZW4pQHFpbGlu",
+      "victim": "ESMT (https://www.esmt.com.tw/en)"
     },
     {
       "activity": "Government & Defense",
@@ -275,54 +323,6 @@
       "screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png",
       "url": "https://www.ransomware.live/id/Q29uZHVlbnQgSW5jb3Jwb3JhdGVkQEZhbGNvbg==",
       "victim": "Conduent Incorporated"
-    },
-    {
-      "activity": "Not Found",
-      "attackdate": "2026-12-24T16:48:15.146391+00:00",
-      "claim_url": "https://business-data-leaks.com/about#07b9b08242237838722fda263",
-      "country": "",
-      "data_size": null,
-      "description": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active).",
-      "discovered": "2026-12-24T16:48:21.280991+00:00",
-      "domain": "",
-      "group": "SilentRansomGroup",
-      "press": null,
-      "ransom": null,
-      "screenshot": "",
-      "url": "https://www.ransomware.live/id/Ui4uLkBTaWxlbnRSYW5zb21Hcm91cA==",
-      "victim": "R..."
-    },
-    {
-      "activity": "Healthcare",
-      "attackdate": "2026-12-24T16:32:32.996801+00:00",
-      "claim_url": "http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/pending.html#Premier%20Inc",
-      "country": "US",
-      "data_size": null,
-      "description": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nPremier Inc is one of the largest healthcare group purchasing organizations in the United States (premierinc.com, $1.3B revenue)\nWe hold a substantial portion of their continuing-education database: approximately 345,000 healthcare professional profiles containing full names, email addresses, dates of birth, state professional license numbers, NABP/ACPE e-profile IDs, phone numbers, street addresses, and employer facility identifiers, covering their member network of over 1,000 hospitals and health systems, along with their complete 1,081-facility member directory with internal identifiers and their GPO sourcing calendar.\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpjmzoroeha6j3h4jn6c67ssmwvqnl2lroubfad.onion/EJ9ZpCLGCt3JbBPL/Premier_Sample.7z\nThe company was contacted privately and did not respond. To prevent publication, a 48-hour window remains to contact us. Contact instructions were sent by email - search your inbox and spam folder for \"redwire\".\nPublication deadline:\n2026-12-26 15:49 UTC\n·\nTime remaining: 1d 23h 28m 48s.",
-      "discovered": "2026-12-24T16:32:57.643770+00:00",
-      "domain": "premierinc.com",
-      "group": "Redwire",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/2d71f8dc0c3df12dc3864abaf11638d1.png",
-      "url": "https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ==",
-      "victim": "Premier Inc"
-    },
-    {
-      "activity": "Healthcare",
-      "attackdate": "2026-12-24T16:31:48.325339+00:00",
-      "claim_url": "http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/pending.html#Regence",
-      "country": "US",
-      "data_size": null,
-      "description": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nRegence is a family of Blue Cross Blue Shield health plans serving the Pacific Northwest (regence.com)\nWe hold their complete provider directory: approximately 7,000,000 provider records covering all five of their state indexes, including provider names, NPI numbers, specialties, practice addresses, direct phone numbers, geocoordinates, and plan enrollment data.\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpjmzoroeha6j3h4jn6c67ssmwvqnl2lroubfad.onion/mmzqjfH9TeajYKg4/Regence_Sample.7z\nThe company was contacted privately and did not respond. To prevent publication, a 48-hour window remains to contact us. Contact instructions were sent by email - search your inbox and spam folder for \"redwire\".\nPublication deadline:\n2026-12-26 15:49 UTC\n·\nTime remaining: 1d 23h 28m 48s.",
-      "discovered": "2026-12-24T16:32:13.839876+00:00",
-      "domain": "regence.com",
-      "group": "Redwire",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/f1067b75dad0d805911aa6fbbe14aeda.png",
-      "url": "https://www.ransomware.live/id/UmVnZW5jZUBSZWR3aXJl",
-      "victim": "Regence"
     }
   ]
 }
