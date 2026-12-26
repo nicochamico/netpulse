@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:27:40.957112+00:00",
+  "generated_at": "2026-12-26T13:37:39.656511+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -20,9 +20,9 @@
         "pqc"
       ],
       "hostnames": [
+        "mdw-wesd-ca.schoolloop.com",
         "one.one.one.one",
-        "wireless.vgregion.se",
-        "dnstest.aws-cof-cml-core-pub-cde-waf-ue1.capitalonegslbex.com"
+        "www.ihs.schoolloop.com"
       ]
     },
     {
