@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:32:24.062447+00:00",
+  "generated_at": "2026-12-27T20:03:56.648195+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -12,17 +12,20 @@
         80,
         443,
         2082,
+        2083,
         8080
       ],
       "risky_ports": [],
       "vulns": [],
       "tags": [
+        "http3",
         "pqc"
       ],
       "hostnames": [
-        "mdw-wesd-ca.schoolloop.com",
         "one.one.one.one",
-        "www.ihs.schoolloop.com"
+        "mshguest.sinaihealthsystem.ca",
+        "wifi-guest.frieslandcampina.com",
+        "sinaihealthsystem.ca"
       ]
     },
     {
