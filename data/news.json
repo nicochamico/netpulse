@@ -1,7 +1,7 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-27T14:12:34.807346+00:00",
+  "last_success": "2026-12-27T19:25:27.127634+00:00",
   "items": [
     {
       "source": "The Hacker News",
@@ -41,6 +41,18 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "published": "Sun, 27 Dec 2026 11:40:59 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "published": "Sun, 27 Dec 2026 10:37:46 -0500"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "published": "Sat, 26 Dec 2026 11:49:38 -0500"
@@ -62,18 +74,6 @@
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "published": "Fri, 25 Dec 2026 10:21:32 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "published": "Thu, 24 Dec 2026 15:35:45 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "published": "Thu, 24 Dec 2026 09:00:43 -0500"
     }
   ]
 }
