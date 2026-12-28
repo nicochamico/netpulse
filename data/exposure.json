@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:17:52.727471+00:00",
+  "generated_at": "2026-12-28T23:54:33.195466+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -36,7 +36,9 @@
       ],
       "risky_ports": [],
       "vulns": [],
-      "tags": [],
+      "tags": [
+        "pqc"
+      ],
       "hostnames": [
         "dns9.quad9.net"
       ]
