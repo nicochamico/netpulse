@@ -1,9 +1,25 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-28T04:45:13.638140+00:00",
+  "last_success": "2026-12-28T13:53:48.536728+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Healthcare",
+      "attackdate": "2026-12-28T01:00:00+00:00",
+      "claim_url": "",
+      "country": "KR",
+      "data_size": null,
+      "description": "Total Data: 1.72 TB: 2,391,157 Files, 8,252 Folders\r\n\r\nDocuments relating to: Alyglo GreenGene F, GC1134A / HM15421, GC1130, GC4006A (mCOVID) Lipid and other projects.\r\n\r\nThe data includes: Incident Test Report, CTD and CMC, GMP, SOP, DMF, RWD and a lot of other documentation.",
+      "discovered": "2026-12-28T02:06:37.787172+00:00",
+      "domain": "",
+      "group": "incransom",
+      "press": null,
+      "ransom": null,
+      "screenshot": "",
+      "url": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ==",
+      "victim": "GC Biopharma"
+    },
     {
       "activity": "Healthcare",
       "attackdate": "2026-12-27T18:44:46.056190+00:00",
@@ -307,22 +323,6 @@
       "screenshot": "https://images.ransomware.live/victims/c6ec6521b2f822e6d71c6801863e2bdc.png",
       "url": "https://www.ransomware.live/id/VCoqIEcqKioqQFBhcmFkb3g=",
       "victim": "T** G****"
-    },
-    {
-      "activity": "Professional Services",
-      "attackdate": "2026-12-27T01:50:04.894832+00:00",
-      "claim_url": "http://gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion/#dentons-sirote",
-      "country": "US",
-      "data_size": "95 GB",
-      "description": "Dentons Sirote is a US law firm based in Birmingham, Alabama. The group claims to hold 95 GB of its data and to have released 13.26 GB (3,881 files) as a first part.",
-      "discovered": "2026-12-27T01:50:13.334604+00:00",
-      "domain": "www.sirote.com",
-      "group": "RX00RX",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/b737cf0c03a7e8572b7544fb0912104b.png",
-      "url": "https://www.ransomware.live/id/RGVudG9ucyBTaXJvdGVAUlgwMFJY",
-      "victim": "Dentons Sirote"
     }
   ]
 }
