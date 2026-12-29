@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:06:07.748051+00:00",
+  "generated_at": "2026-12-29T21:50:15.669905+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -22,9 +22,10 @@
         "pqc"
       ],
       "hostnames": [
-        "kcknewchelsea.schoolloop.com",
-        "clearsettle.com",
-        "one.one.one.one"
+        "one.one.one.one",
+        "mshguest.sinaihealthsystem.ca",
+        "wifi-guest.frieslandcampina.com",
+        "sinaihealthsystem.ca"
       ]
     },
     {
