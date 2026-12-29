@@ -1,79 +1,79 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-28T13:53:48.536728+00:00",
+  "last_success": "2026-12-29T05:53:34.304657+00:00",
   "items": [
     {
       "source": "The Hacker News",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "published": "Mon, 28 Dec 2026 11:16:55 +0530"
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "published": "Tue, 29 Dec 2026 09:48:04 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "published": "Mon, 28 Dec 2026 10:04:56 +0530"
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "published": "Tue, 29 Dec 2026 09:37:44 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "published": "Mon, 28 Dec 2026 09:46:20 +0530"
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "published": "Tue, 29 Dec 2026 09:18:40 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "published": "Mon, 28 Dec 2026 09:19:24 +0530"
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "published": "Tue, 29 Dec 2026 09:06:54 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "published": "Mon, 28 Dec 2026 08:34:29 +0530"
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "published": "Tue, 29 Dec 2026 08:48:00 +0530"
     },
     {
       "source": "The Hacker News",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "published": "Sat, 26 Dec 2026 14:17:44 +0530"
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "published": "Tue, 29 Dec 2026 08:47:05 +0530"
     },
     {
       "source": "BleepingComputer",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "published": "Mon, 28 Dec 2026 08:28:56 -0500"
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "published": "Mon, 28 Dec 2026 17:51:08 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "published": "Mon, 28 Dec 2026 07:23:41 -0500"
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "published": "Mon, 28 Dec 2026 16:37:41 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "published": "Sun, 27 Dec 2026 11:40:59 -0500"
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "published": "Mon, 28 Dec 2026 14:59:35 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "published": "Sun, 27 Dec 2026 10:37:46 -0500"
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "published": "Mon, 28 Dec 2026 10:45:22 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "published": "Sat, 26 Dec 2026 11:49:38 -0500"
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "published": "Mon, 28 Dec 2026 10:23:54 -0500"
     },
     {
       "source": "BleepingComputer",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "published": "Sat, 26 Dec 2026 10:32:34 -0500"
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "published": "Mon, 28 Dec 2026 09:39:18 -0500"
     }
   ]
 }
