@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:12:26.897478+00:00",
+  "generated_at": "2026-12-29T15:06:07.748051+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -40,6 +40,7 @@
         "pqc"
       ],
       "hostnames": [
+        "test.itris.ch",
         "dns9.quad9.net"
       ]
     }
