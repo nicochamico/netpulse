@@ -1,8 +1,26 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-29T14:31:10.041311+00:00",
+  "last_success": "2026-12-29T21:43:18.908675+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "published": "Tue, 29 Dec 2026 21:41:48 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "published": "Tue, 29 Dec 2026 21:41:45 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "published": "Tue, 29 Dec 2026 21:37:53 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -22,58 +40,40 @@
       "published": "Tue, 29 Dec 2026 17:45:11 +0530"
     },
     {
-      "source": "The Hacker News",
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "published": "Tue, 29 Dec 2026 17:33:05 +0530"
+      "source": "BleepingComputer",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "published": "Tue, 29 Dec 2026 15:36:45 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "published": "Tue, 29 Dec 2026 13:20:25 +0530"
+      "source": "BleepingComputer",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "published": "Tue, 29 Dec 2026 14:17:32 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "published": "Tue, 29 Dec 2026 09:48:04 +0530"
+      "source": "BleepingComputer",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "published": "Tue, 29 Dec 2026 11:32:43 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "published": "Tue, 29 Dec 2026 10:00:16 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "published": "Tue, 29 Dec 2026 09:43:10 -0500"
     },
     {
       "source": "BleepingComputer",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
       "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
       "published": "Tue, 29 Dec 2026 07:28:42 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "published": "Tue, 29 Dec 2026 05:56:50 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "published": "Tue, 29 Dec 2026 04:16:32 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "published": "Tue, 29 Dec 2026 03:14:58 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "published": "Mon, 28 Dec 2026 17:51:08 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "published": "Mon, 28 Dec 2026 16:37:41 -0500"
     }
   ]
 }
