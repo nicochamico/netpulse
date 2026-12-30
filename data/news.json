@@ -1,8 +1,26 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-30T10:16:59.191721+00:00",
+  "last_success": "2026-12-30T18:14:58.940077+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published": "Wed, 30 Dec 2026 20:48:58 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "published": "Wed, 30 Dec 2026 20:37:26 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "published": "Wed, 30 Dec 2026 17:12:48 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
@@ -22,58 +40,40 @@
       "published": "Wed, 30 Dec 2026 08:08:42 +0530"
     },
     {
-      "source": "The Hacker News",
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "published": "Tue, 29 Dec 2026 21:41:48 +0530"
+      "source": "BleepingComputer",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "published": "Wed, 30 Dec 2026 11:31:42 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "published": "Tue, 29 Dec 2026 21:41:45 +0530"
+      "source": "BleepingComputer",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "published": "Wed, 30 Dec 2026 10:26:18 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "published": "Tue, 29 Dec 2026 21:37:53 +0530"
+      "source": "BleepingComputer",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "published": "Wed, 30 Dec 2026 08:58:29 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "published": "Wed, 30 Dec 2026 08:10:18 -0500"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "published": "Wed, 30 Dec 2026 07:51:52 -0500"
     },
     {
       "source": "BleepingComputer",
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
       "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
       "published": "Wed, 30 Dec 2026 04:16:32 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "published": "Wed, 30 Dec 2026 03:14:11 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "published": "Tue, 29 Dec 2026 15:36:45 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "published": "Tue, 29 Dec 2026 14:17:32 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "published": "Tue, 29 Dec 2026 11:32:43 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "published": "Tue, 29 Dec 2026 10:00:16 -0500"
     }
   ]
 }

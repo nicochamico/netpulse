@@ -1,9 +1,25 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-30T10:16:59.191721+00:00",
+  "last_success": "2026-12-30T18:14:58.940077+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Education",
+      "attackdate": "2026-12-30T09:38:03.037155+00:00",
+      "claim_url": "",
+      "country": "MM",
+      "data_size": null,
+      "description": "NOTHING operation compromising MIBA College (MIBA) student accounts, exposing personal information, academic records, and financial data.\n- 693 user records — full PII: name, email, phone, NRC, DOB, father name, address\n- 312 student records • 690 enrollments (courses, intakes, registration numbers)\n- 213 registration form dumps — incl. NRC front/back & payment proof filenames\n- 337 profile photos • 758 grade rows • 31 courses • 159 subjects\n- Main database credentials leaked in logs (MySQL)",
+      "discovered": "2026-12-30T09:38:03.557411+00:00",
+      "domain": "mibacollege.com",
+      "group": "Nothing",
+      "press": null,
+      "ransom": null,
+      "screenshot": "",
+      "url": "https://www.ransomware.live/id/TUlCQSBDb2xsZWdlQE5vdGhpbmc=",
+      "victim": "MIBA College"
+    },
     {
       "activity": "Healthcare",
       "attackdate": "2026-12-30T03:25:37.241747+00:00",
@@ -99,6 +115,22 @@
       "screenshot": "https://images.ransomware.live/victims/c9b2f2f68e2c68717914967bf701ef81.png",
       "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4=",
       "victim": "Blue Cross and Blue Shield of Montana"
+    },
+    {
+      "activity": "Technology",
+      "attackdate": "2026-12-30T00:00:00+00:00",
+      "claim_url": "",
+      "country": "MX",
+      "data_size": null,
+      "description": "se ah logrado acceder a los servidores de la empresa desarolladora \"softok\",no tienen datos de valor asi que decidimos modificar la mayoria de subdominios que manejan: bookstand.softok2.com bvm2-stage.softok2.mx decohr.softok2.com domino.softok2.com enfoca2.softok2.com larafresh.softok2.com softocloud.softok2.com vgi-stage.softok2.com vgi.softok2.com woodward.softok2.com Feliz año nuevo softok!!",
+      "discovered": "2026-12-30T07:53:04.355735+00:00",
+      "domain": "",
+      "group": "Exodus",
+      "press": null,
+      "ransom": null,
+      "screenshot": "",
+      "url": "https://www.ransomware.live/id/U29mdG9rMkBFeG9kdXM=",
+      "victim": "Softok2"
     },
     {
       "activity": "Retail & E-Commerce",
@@ -291,38 +323,6 @@
       "screenshot": "",
       "url": "https://www.ransomware.live/id/RUxFQ1RST05JQyBQUk9DRVNTSU5HIFNFUlZJQ0VTIExMQ0BCb29iYSBQcm9qZWN0",
       "victim": "ELECTRONIC PROCESSING SERVICES LLC"
-    },
-    {
-      "activity": "Government & Defense",
-      "attackdate": "2026-12-29T14:45:05.989000+00:00",
-      "claim_url": "",
-      "country": "US",
-      "data_size": null,
-      "description": "Law Enforcement Stolen data: 24 GB.",
-      "discovered": "2026-12-29T15:21:18.554891+00:00",
-      "domain": "www.galaxva.com",
-      "group": "Booba Project",
-      "press": null,
-      "ransom": null,
-      "screenshot": "",
-      "url": "https://www.ransomware.live/id/R2FsYXggUG9saWNlIERlcHRAQm9vYmEgUHJvamVjdA==",
-      "victim": "Galax Police Dept"
-    },
-    {
-      "activity": "Energy & Utilities",
-      "attackdate": "2026-12-29T14:42:28.988000+00:00",
-      "claim_url": "",
-      "country": "US",
-      "data_size": null,
-      "description": "Utilities Stolen data: 73 GB.",
-      "discovered": "2026-12-29T15:21:39.084175+00:00",
-      "domain": "www.swwater.com",
-      "group": "Booba Project",
-      "press": null,
-      "ransom": null,
-      "screenshot": "",
-      "url": "https://www.ransomware.live/id/U291dGh3ZXN0IFdhdGVyIEF1dGhvcml0eUBCb29iYSBQcm9qZWN0",
-      "victim": "Southwest Water Authority"
     }
   ]
 }
