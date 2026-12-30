@@ -1,8 +1,26 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-30T02:24:33.277456+00:00",
+  "last_success": "2026-12-30T10:16:59.191721+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "published": "Wed, 30 Dec 2026 13:27:59 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "published": "Wed, 30 Dec 2026 10:48:45 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "published": "Wed, 30 Dec 2026 08:08:42 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -22,22 +40,16 @@
       "published": "Tue, 29 Dec 2026 21:37:53 +0530"
     },
     {
-      "source": "The Hacker News",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "published": "Tue, 29 Dec 2026 18:16:39 +0530"
+      "source": "BleepingComputer",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "published": "Wed, 30 Dec 2026 04:16:32 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "published": "Tue, 29 Dec 2026 18:01:15 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "published": "Tue, 29 Dec 2026 17:45:11 +0530"
+      "source": "BleepingComputer",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "published": "Wed, 30 Dec 2026 03:14:11 -0500"
     },
     {
       "source": "BleepingComputer",
@@ -62,18 +74,6 @@
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
       "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
       "published": "Tue, 29 Dec 2026 10:00:16 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "published": "Tue, 29 Dec 2026 09:43:10 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "published": "Tue, 29 Dec 2026 07:28:42 -0500"
     }
   ]
 }
