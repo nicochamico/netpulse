@@ -1,7 +1,7 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-30T18:14:58.940077+00:00",
+  "last_success": "2026-12-31T00:18:40.001220+00:00",
   "items": [
     {
       "source": "The Hacker News",
@@ -41,6 +41,12 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "published": "Wed, 30 Dec 2026 17:47:28 -0500"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Princess Cruises phishing emails use real customer booking data",
       "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
       "published": "Wed, 30 Dec 2026 11:31:42 -0500"
@@ -68,12 +74,6 @@
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
       "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
       "published": "Wed, 30 Dec 2026 07:51:52 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-      "published": "Wed, 30 Dec 2026 04:16:32 -0500"
     }
   ]
 }
