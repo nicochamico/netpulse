@@ -1,8 +1,38 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-31T07:40:29.581056+00:00",
+  "last_success": "2026-12-31T15:57:56.109228+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "published": "Thu, 31 Dec 2026 20:47:26 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "published": "Thu, 31 Dec 2026 17:24:01 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "published": "Thu, 31 Dec 2026 14:21:31 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "published": "Thu, 31 Dec 2026 14:18:35 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "published": "Thu, 31 Dec 2026 14:04:19 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -10,34 +40,22 @@
       "published": "Thu, 31 Dec 2026 07:47:50 +0530"
     },
     {
-      "source": "The Hacker News",
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "published": "Thu, 31 Dec 2026 06:48:44 +0530"
+      "source": "BleepingComputer",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "published": "Thu, 31 Dec 2026 10:49:47 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "published": "Thu, 31 Dec 2026 06:44:13 +0530"
+      "source": "BleepingComputer",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "published": "Thu, 31 Dec 2026 09:45:30 -0500"
     },
     {
-      "source": "The Hacker News",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "published": "Wed, 30 Dec 2026 20:48:58 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "published": "Wed, 30 Dec 2026 20:37:26 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "published": "Wed, 30 Dec 2026 17:12:48 +0530"
+      "source": "BleepingComputer",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "published": "Thu, 31 Dec 2026 03:15:23 -0500"
     },
     {
       "source": "BleepingComputer",
@@ -56,24 +74,6 @@
       "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
       "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
       "published": "Wed, 30 Dec 2026 10:26:18 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "published": "Wed, 30 Dec 2026 08:58:29 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-      "published": "Wed, 30 Dec 2026 08:10:18 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "published": "Wed, 30 Dec 2026 07:51:52 -0500"
     }
   ]
 }

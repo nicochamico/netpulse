@@ -1,9 +1,41 @@
 {
   "source": "ransomware.live",
   "status": "fresh",
-  "last_success": "2026-12-31T07:40:29.581056+00:00",
+  "last_success": "2026-12-31T15:57:56.109228+00:00",
   "count": 100,
   "items": [
+    {
+      "activity": "Manufacturing",
+      "attackdate": "2026-12-31T08:21:03.370438+00:00",
+      "claim_url": "http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/tdk-com",
+      "country": "JP",
+      "data_size": "315 GB",
+      "description": "TDK CORP DATA BREACH. 315GB of European operations data leaked including employee emails, salary records, client pricing for Bosch and Continental, intercompany financial transacti...",
+      "discovered": "2026-12-31T08:21:19.602610+00:00",
+      "domain": "tdk.com",
+      "group": "BrainCipher",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/e23a8faf6d0e1a7e02a64e25c4698b7b.png",
+      "url": "https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg==",
+      "victim": "tdk.com"
+    },
+    {
+      "activity": "Technology",
+      "attackdate": "2026-12-31T03:04:12.698339+00:00",
+      "claim_url": "http://everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion/news/mr-hi-smart",
+      "country": "",
+      "data_size": null,
+      "description": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a company called \"Mr.Hi Smart+.\" Providing fabricated details about its industry, operations, or country would risk spreading inaccurate threat intelligence. If you have additional context (such as a parent company, region, website, or sector), I can try to help assess it further.",
+      "discovered": "2026-12-31T04:05:46.033836+00:00",
+      "domain": "misterhiwashdry.com",
+      "group": "everest",
+      "press": null,
+      "ransom": null,
+      "screenshot": "https://images.ransomware.live/victims/f00e296d4e6d6a6cf8757318f13ea007.png",
+      "url": "https://www.ransomware.live/id/TXIuSGkgU21hcnQrQGV2ZXJlc3Q=",
+      "victim": "Mr.Hi Smart+"
+    },
     {
       "activity": "Healthcare",
       "attackdate": "2026-12-31T01:38:27.970298+00:00",
@@ -89,8 +121,8 @@
       "attackdate": "2026-12-30T20:50:57.903783+00:00",
       "claim_url": "http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/arnamarketing-com",
       "country": "BR",
-      "data_size": null,
-      "description": "[AI generated] N/A\n\nI don't have reliable, verified information about a company at \"arnamarketing.com.\" Rather than speculate about a specific business entity—including details like its operations, industry positioning, or country—I'd be providing fabricated information, which isn't appropriate for threat intelligence purposes where accuracy matters.\n\nIf you need information on this domain, I'd suggest checking WHOIS records, the website directly, or business registries for verified details.",
+      "data_size": "1+ TB",
+      "description": "ARNA MARKETING DATA BREACH. 1+ TB of healthcare operations data leaked including 160K+ PHI records, medical decision documents, employee salary history, client pricing for Aetna an...",
       "discovered": "2026-12-30T20:51:20.641543+00:00",
       "domain": "arnamarketing.com",
       "group": "BrainCipher",
@@ -291,38 +323,6 @@
       "screenshot": "https://images.ransomware.live/victims/4eba202aadcfa943ab37af5696c66072.png",
       "url": "https://www.ransomware.live/id/TmF0aW9uYWwgQmV2ZXJhZ2VAcWlsaW4=",
       "victim": "National Beverage"
-    },
-    {
-      "activity": "Technology",
-      "attackdate": "2026-12-30T00:00:00+00:00",
-      "claim_url": "http://redjohndh7ggxwlmkclascdjoqpzkmsbmju2nf3wxb3bgvstyzv5nfyd.onion/claims/rj-016",
-      "country": "",
-      "data_size": "591.7 MB",
-      "description": "[RJ-016] We did not reach out to Exodus because we do not think this data is worth much to people other than researchers and blockchain analysts.\n855,855 orders, 2017-09-27 to 2026-12-26\n751,223 complete, 83,605 expired, 18,261 failed, 2,399 in progress, 182 refunded, 169 delayed, 16 without status\n6,784 trading pairs\nPay-in addresses, recipient addresses, refund addresses, transaction IDs, amounts and messages\n76 partner exchange orders\n4,197 provider-side order responses\n3 files: orders.jsonl (588.9 MB), partner_orders.jsonl (40.1 KB), provider_orders.jsonl (2.8 MB)\n591.7 MB raw",
-      "discovered": "2026-12-30T18:07:35.710745+00:00",
-      "domain": "exodus.com",
-      "group": "Red John",
-      "press": null,
-      "ransom": null,
-      "screenshot": "https://images.ransomware.live/victims/beaf3b5476c743cf963d28c61adcb777.png",
-      "url": "https://www.ransomware.live/id/RXhvZHVzQFJlZCBKb2hu",
-      "victim": "Exodus"
-    },
-    {
-      "activity": "Technology",
-      "attackdate": "2026-12-30T00:00:00+00:00",
-      "claim_url": "",
-      "country": "MX",
-      "data_size": null,
-      "description": "se ah logrado acceder a los servidores de la empresa desarolladora \"softok\",no tienen datos de valor asi que decidimos modificar la mayoria de subdominios que manejan: bookstand.softok2.com bvm2-stage.softok2.mx decohr.softok2.com domino.softok2.com enfoca2.softok2.com larafresh.softok2.com softocloud.softok2.com vgi-stage.softok2.com vgi.softok2.com woodward.softok2.com Feliz año nuevo softok!!",
-      "discovered": "2026-12-30T07:53:04.355735+00:00",
-      "domain": "",
-      "group": "Exodus",
-      "press": null,
-      "ransom": null,
-      "screenshot": "",
-      "url": "https://www.ransomware.live/id/U29mdG9rMkBFeG9kdXM=",
-      "victim": "Softok2"
     }
   ]
 }
