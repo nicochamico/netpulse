@@ -1,8 +1,32 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2027-01-01T02:25:57.194020+00:00",
+  "last_success": "2027-01-01T10:40:36.063831+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "published": "Fri, 01 Jan 2027 16:02:44 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "published": "Fri, 01 Jan 2027 12:32:29 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "published": "Fri, 01 Jan 2027 12:24:38 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "published": "Fri, 01 Jan 2027 11:17:13 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
@@ -14,30 +38,6 @@
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "published": "Thu, 31 Dec 2026 20:47:26 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "published": "Thu, 31 Dec 2026 17:24:01 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "published": "Thu, 31 Dec 2026 14:21:31 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "published": "Thu, 31 Dec 2026 14:18:35 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "published": "Thu, 31 Dec 2026 14:04:19 +0530"
     },
     {
       "source": "BleepingComputer",
