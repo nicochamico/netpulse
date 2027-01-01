@@ -1,10 +1,10 @@
 {
   "source": "NetPulse calculated risk score",
   "status": "live",
-  "last_success": "2027-01-01T00:11:18.675196+00:00",
+  "last_success": "2027-01-01T02:25:57.929594+00:00",
   "score": 7,
   "label": "LOW RISK",
-  "trend": "-28",
+  "trend": "+0",
   "components": {
     "kev_score": 12,
     "epss_score": 2.19,

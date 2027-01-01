@@ -1,8 +1,14 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2026-12-31T21:45:40.832541+00:00",
+  "last_success": "2027-01-01T02:25:57.194020+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "published": "Fri, 01 Jan 2027 07:33:26 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
@@ -32,12 +38,6 @@
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
       "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
       "published": "Thu, 31 Dec 2026 14:04:19 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "published": "Thu, 31 Dec 2026 07:47:50 +0530"
     },
     {
       "source": "BleepingComputer",
