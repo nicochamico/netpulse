@@ -1,14 +1,14 @@
 {
   "source": "NetPulse calculated risk score",
   "status": "live",
-  "last_success": "2027-01-01T18:42:59.946005+00:00",
+  "last_success": "2027-01-01T21:50:45.362212+00:00",
   "score": 9,
   "label": "LOW RISK",
-  "trend": "+2",
+  "trend": "+0",
   "components": {
     "kev_score": 12,
     "epss_score": 3.28,
-    "ransomware_score": 28,
+    "ransomware_score": 25,
     "bgp_score": 0,
     "noise_score": 5,
     "exposure_score": 0
@@ -23,6 +23,6 @@
   },
   "window": {
     "kev_new_items_48h": 1,
-    "ransomware_new_victims_24h": 11
+    "ransomware_new_victims_24h": 10
   }
 }
