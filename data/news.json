@@ -1,8 +1,20 @@
 {
   "source": "Cybersecurity RSS",
   "status": "fresh",
-  "last_success": "2027-01-01T10:40:36.063831+00:00",
+  "last_success": "2027-01-01T18:42:58.750545+00:00",
   "items": [
+    {
+      "source": "The Hacker News",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "published": "Fri, 01 Jan 2027 17:00:00 +0530"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "published": "Fri, 01 Jan 2027 16:50:28 +0530"
+    },
     {
       "source": "The Hacker News",
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
@@ -28,16 +40,10 @@
       "published": "Fri, 01 Jan 2027 11:17:13 +0530"
     },
     {
-      "source": "The Hacker News",
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "published": "Fri, 01 Jan 2027 07:33:26 +0530"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "published": "Thu, 31 Dec 2026 20:47:26 +0530"
+      "source": "BleepingComputer",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "published": "Fri, 01 Jan 2027 08:31:39 -0500"
     },
     {
       "source": "BleepingComputer",
@@ -68,12 +74,6 @@
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "published": "Thu, 31 Dec 2026 03:15:23 -0500"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "published": "Wed, 30 Dec 2026 17:47:28 -0500"
     }
   ]
 }

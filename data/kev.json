@@ -1,7 +1,7 @@
 {
   "source": "CISA KEV + FIRST EPSS",
   "status": "fresh",
-  "last_success": "2027-01-01T10:40:36.063831+00:00",
+  "last_success": "2027-01-01T18:42:58.750545+00:00",
   "count": 1883,
   "items": [
     {
@@ -19,8 +19,8 @@
       "cwes": [
         "CWE-288"
       ],
-      "epss": 0.01446,
-      "epss_percentile": 0.74947
+      "epss": 0.08548,
+      "epss_percentile": 0.95366
     },
     {
       "cveID": "CVE-2026-107105",
@@ -38,7 +38,7 @@
         "CWE-288"
       ],
       "epss": 0.01399,
-      "epss_percentile": 0.74177
+      "epss_percentile": 0.74199
     },
     {
       "cveID": "CVE-2026-149566",
@@ -55,8 +55,8 @@
       "cwes": [
         "CWE-78"
       ],
-      "epss": 0.02206,
-      "epss_percentile": 0.83692
+      "epss": 0.04528,
+      "epss_percentile": 0.92083
     },
     {
       "cveID": "CVE-2026-13403",
@@ -73,8 +73,8 @@
       "cwes": [
         "CWE-918"
       ],
-      "epss": 0.0167,
-      "epss_percentile": 0.78287
+      "epss": 0.03171,
+      "epss_percentile": 0.88833
     },
     {
       "cveID": "CVE-2026-107101",
@@ -92,7 +92,7 @@
         "CWE-290"
       ],
       "epss": 0.01346,
-      "epss_percentile": 0.73158
+      "epss_percentile": 0.73184
     },
     {
       "cveID": "CVE-2026-94182",
@@ -110,7 +110,7 @@
         "CWE-1390"
       ],
       "epss": 0.01693,
-      "epss_percentile": 0.78588
+      "epss_percentile": 0.78607
     },
     {
       "cveID": "CVE-2026-160616",
@@ -128,7 +128,7 @@
         "CWE-1220"
       ],
       "epss": 0.00983,
-      "epss_percentile": 0.6426
+      "epss_percentile": 0.64289
     },
     {
       "cveID": "CVE-2026-160618",
@@ -146,7 +146,7 @@
         "CWE-73"
       ],
       "epss": 0.01024,
-      "epss_percentile": 0.65452
+      "epss_percentile": 0.6548
     },
     {
       "cveID": "CVE-2026-160619",
@@ -164,7 +164,7 @@
         "CWE-502"
       ],
       "epss": 0.03891,
-      "epss_percentile": 0.90877
+      "epss_percentile": 0.90886
     },
     {
       "cveID": "CVE-2026-161211",
@@ -183,7 +183,7 @@
         "CWE-94"
       ],
       "epss": 0.06258,
-      "epss_percentile": 0.93966
+      "epss_percentile": 0.93973
     }
   ]
 }
