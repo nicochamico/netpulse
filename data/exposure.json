@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:57:45.130888+00:00",
+  "generated_at": "2027-01-01T15:43:20.783665+00:00",
   "source": "Shodan InternetDB",
   "monitored": 2,
   "unique_cves": [],
@@ -22,10 +22,9 @@
         "pqc"
       ],
       "hostnames": [
-        "bounce.scadboxoffice.com",
-        "guestwifi.subaru.com",
-        "one.one.one.one",
-        "scadboxoffice.com"
+        "guest.nikonprecision.com",
+        "wireless.mohawkcollege.ca",
+        "one.one.one.one"
       ]
     },
     {
